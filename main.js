@@ -406,33 +406,6 @@
   });
   window.addEventListener("resize", () => cuerdas.forEach((c) => { medirCuerda(c); pintarCuerda(c, 0); }));
 
-  // 12. Cinta de servicios: corre sola, el scroll la empuja -----------------
-  const pista = document.querySelector(".cinta__pista");
-  if (pista) {
-    const original = [...pista.children];
-    original.forEach((n) => pista.append(n.cloneNode(true)));   // dos vueltas para el bucle sin costura
-    let x = 0, dir = -1, extra = 0, yAnt = window.scrollY, anda = false, ultimoT = 0;
-    window.addEventListener("scroll", () => {
-      const d = window.scrollY - yAnt; yAnt = window.scrollY;
-      if (Math.abs(d) > 1) dir = d > 0 ? -1 : 1;
-      extra = Math.min(14, extra + Math.abs(d) * 0.06);
-    }, { passive: true });
-    const correr = (ahora) => {
-      if (!anda) return;
-      const dt = Math.min(0.05, (ahora - (ultimoT || ahora)) / 1000); ultimoT = ahora;
-      const mitad = pista.scrollWidth / 2;
-      x += dir * (42 * dt + extra);
-      extra *= 0.92;
-      if (x <= -mitad) x += mitad; if (x > 0) x -= mitad;
-      pista.style.transform = `translate3d(${x.toFixed(2)}px, 0, 0)`;
-      requestAnimationFrame(correr);
-    };
-    inView(pista.parentElement, () => {
-      anda = true; ultimoT = 0; requestAnimationFrame(correr);
-      return () => { anda = false; };
-    });
-  }
-
   // 13. Casos como pistas: el nombre sube de su máscara, suena la pista que
   //     pasa por el centro (con mouse o con dedo, igual) y su onda late.
   const pistas = [...document.querySelectorAll(".pista")].map((el) => {

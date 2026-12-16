@@ -1,244 +1,316 @@
 <!doctype html>
-<html lang="es">
+<html lang="es-EC">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow">
-<title>El sitio de MUSICAM Ecuador · Equator Consulting Group</title>
-<meta property="og:type" content="website">
-<meta property="og:title" content="El sitio de MUSICAM Ecuador · Equator Consulting Group">
-<meta property="og:description" content="Todo lo que tiene la página, para qué sirve cada parte y lo que necesitamos para publicarla.">
-<meta property="og:url" content="https://equator-consulting-group.github.io/musicam-presentacion/">
-<meta property="og:image" content="https://equator-consulting-group.github.io/musicam-presentacion/img/compartir.jpg">
-<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="marca/favicon.png">
-<link rel="stylesheet" href="marca/marca.css">
-<link rel="stylesheet" href="presentacion.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>MUSICAM Ecuador | Ambientación musical y audiobranding</title>
+  <meta name="description" content="Creamos experiencias que vinculan emocionalmente a los clientes con las marcas. Equipo RM8, plataforma RMX y Radio In Store en más de 1000 puntos en Ecuador.">
+  <link rel="canonical" href="https://equator-consulting-group.github.io/musicam/">
+  <meta name="theme-color" content="#0B0D12">
+  <!-- Configuración que llena publicar.py: código de Google Analytics 4 (vacío = apagado) -->
+  <meta name="ga4" content="">
+  <!-- verificacion-google -->
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <!-- Al compartir el enlace (WhatsApp, LinkedIn, Facebook, X) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_EC">
+  <meta property="og:site_name" content="MUSICAM Ecuador">
+  <meta property="og:title" content="MUSICAM Ecuador | Ambientación musical y audiobranding">
+  <meta property="og:description" content="Creamos experiencias que vinculan emocionalmente a los clientes con las marcas. Equipo RM8, plataforma RMX y Radio In Store en más de 1000 puntos en Ecuador.">
+  <meta property="og:url" content="https://equator-consulting-group.github.io/musicam/">
+  <meta property="og:image" content="https://equator-consulting-group.github.io/musicam/assets/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Logo de MUSICAM sobre ondas de sonido de colores">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- Ficha de empresa para Google (datos estructurados). Dirección y teléfono se agregan al tenerlos. -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "MUSICAM Ecuador",
+  "alternateName": "MUSICAM",
+  "slogan": "sensory marketing specialists",
+  "url": "https://equator-consulting-group.github.io/musicam/",
+  "logo": "https://equator-consulting-group.github.io/musicam/assets/musicam-logo.png",
+  "description": "Creamos experiencias que vinculan emocionalmente a los clientes con las marcas, con el objetivo de incrementar su valor y estimular sus ventas.",
+  "areaServed": {
+    "@type": "Country",
+    "name": "Ecuador"
+  },
+  "knowsAbout": [
+    "Audiobranding",
+    "Ambientación musical",
+    "Radio In Store",
+    "Gestión de campañas publicitarias",
+    "Alquiler de equipos de megafonía para eventos"
+  ]
+}
+  </script>
+  <link rel="preload" href="assets/musicam-texto-claro.png" as="image" fetchpriority="high">
+  <link rel="preload" href="assets/fuentes/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/fuentes/archivo.css">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    // Oculta lo que va a entrar animado solo si hay JS. Si Motion no carga en 2,5 s, se muestra todo.
+    document.documentElement.classList.add("js");
+    setTimeout(function () { if (!document.documentElement.classList.contains("motion-ok")) document.documentElement.classList.add("motion-off"); }, 2500);
+  </script>
 </head>
-<body>
-<main class="mazo">
-<div class="hueco"><section class="lamina portada terracota">
-  <div class="barra"><svg class="logo grande" viewBox="0 0 1238 489" role="img" aria-label="Equator Consulting Group"><path d="M273.05 1L277 0.22L278.28 1L294.25 70L294 71.15L291 72.31L99 116.9L97.76 118L113.86 188L115 189.37L164 178.42L310 143.86L311.43 145L312.38 149L326.93 214L132 260.1L131.32 262L132.6 268L149.3 341L150 341.91L155 341.26L312.6 304L312.67 282L313.8 267L315.76 254L318.78 241L327.34 216L327.56 214L329.17 212L335.67 199L342.74 187L349.67 177L359.46 165L371 153.17L380.3 145L391 136.9L405 127.94L421 119.49L432 114.61L445 109.77L463 104.66L477 101.64L497 98.94L523 98.14L539 98.8L555 100.75L571 103.77L585 107.65L597 111.8L609 116.94L621 123.41L632 130.67L641 137.85L652 148.21L653.32 147L661.8 133L670.64 121L679.34 111L689 101.4L699 92.91L713 82.68L726 74.81L736 69.73L748 64.63L762 59.77L777 55.83L794 52.71L804 51.52L824 50.65L844 51.56L854 52.7L867 54.82L883 58.73L896 62.93L910 68.55L922 74.55L934 81.82L946 90.66L953 96.74L961.47 105L970.26 115L978.31 126L985.16 137L992.18 151L997.22 164L1002.34 181L1003.19 185L1002.84 186L924 199.21L922.5 198L918.43 184L915.16 176L910.23 167L904.61 159L898.18 152L891 145.78L884 140.76L875 135.64L866 131.82L852 127.68L840 125.79L829 124.92L819 125.08L805 126.65L796 128.68L784 132.56L775 136.53L766 141.48L754.04 150L746.23 157L738.82 165L732.7 173L724.8 186L719.64 197L715.59 208L711.88 222L709.82 234L708.64 246L708.65 263L709.72 274L711.64 285L714.7 296L721.99 313L726.71 321L732.42 329L743 340.27L750 346.11L759 352.25L768 357.1L778 361.31L796 366.29L815 368.49L825 368.39L835 367.36L846 365.33L858 361.33L867 357.15L879 349.39L890.14 339L897.29 330L903.37 320L909 307L908.71 306L907 305.4L842 297.86L841.43 297L841.78 293L847.86 241L849 238.9L1004 256.7L1004.82 258L1004.22 264L980.95 449L980 450.03L973 449.45L919 443.12L914.14 442L913.8 441L914.74 433L926.27 340L926 337.53L925 338.54L917.05 357L908.34 374L899.21 388L890.16 399L879 409.81L866 419.38L851 427.36L841 431.23L826 435.2L812 437.28L795 437.78L775 436.29L759 433.2L739 427.29L722 420.18L709 413.13L697 405.19L686 396.58L676 387.18L669 379.64L661.98 371L651.81 356L639.58 332L634.67 319L630.86 306L625.87 279L624.88 268L624.53 252L626.28 225L625 224.62L603 232.1L601.76 231L596.45 218L589.35 206L582.21 197L574 189.47L562 181.67L550 176.65L539 173.79L521 171.71L503 172.42L493 173.87L481 176.66L462 183.65L449 190.51L437 198.92L427 208.15L417.62 219L408.78 233L403.77 244L399.61 257L396.81 272L395.86 290L396.83 305L399.7 322L403.55 335L408.48 347L415.61 360L423 370.31L434 382.25L445 391.3L459 400.21L470 405.36L481 409.49L496 413.42L509 415.24L527 415.64L544 414.39L558 411.27L570 407.21L581 402.25L594 394.54L595 394.47L596.15 396L625.43 461L626.04 463L625 464.38L605 473.29L583 480.43L560 485.34L544 487.27L518 488.27L498 487.21L483 485.36L472 483.3L453 478.36L436 472.43L416 463.1L395 450.29L382 440.17L367.02 426L354 411L341.74 393L332.71 376L331 374.92L92 431.28L87 431.88L82.89 417L12.68 119L1.74 72L0.6 65L2 63.9L19 59.88L273.05 1Z" fill="currentColor" fill-rule="evenodd"/><polygon points="1048.3,91.1 1181.4,27.9 1233.4,134.0 1172.5,158.1 1194.4,209.7 1093.0,218.7" fill="#1e232a"/></svg><span>Diciembre de 2026</span></div>
-  <p class="eyebrow">Presentación del sitio web</p>
-  <h1 class="display"><span class="virada">El sitio que</span> <span class="alza virada">suena</span></h1>
-  <p class="bajada">Todo lo que tiene la página de MUSICAM Ecuador, para qué sirve cada parte y lo que necesitamos de ustedes para publicarla.</p>
-  <dl class="para"><dt>Para</dt><dd>Gabriela, MUSICAM Ecuador</dd><dt>De</dt><dd>Isaac Valarezo, Equator Consulting Group</dd></dl>
-</section></div>
-<div class="hueco"><section class="lamina ">
-<div class="barra"><svg class="logo" viewBox="0 0 1238 489" role="img" aria-label="Equator Consulting Group"><path d="M273.05 1L277 0.22L278.28 1L294.25 70L294 71.15L291 72.31L99 116.9L97.76 118L113.86 188L115 189.37L164 178.42L310 143.86L311.43 145L312.38 149L326.93 214L132 260.1L131.32 262L132.6 268L149.3 341L150 341.91L155 341.26L312.6 304L312.67 282L313.8 267L315.76 254L318.78 241L327.34 216L327.56 214L329.17 212L335.67 199L342.74 187L349.67 177L359.46 165L371 153.17L380.3 145L391 136.9L405 127.94L421 119.49L432 114.61L445 109.77L463 104.66L477 101.64L497 98.94L523 98.14L539 98.8L555 100.75L571 103.77L585 107.65L597 111.8L609 116.94L621 123.41L632 130.67L641 137.85L652 148.21L653.32 147L661.8 133L670.64 121L679.34 111L689 101.4L699 92.91L713 82.68L726 74.81L736 69.73L748 64.63L762 59.77L777 55.83L794 52.71L804 51.52L824 50.65L844 51.56L854 52.7L867 54.82L883 58.73L896 62.93L910 68.55L922 74.55L934 81.82L946 90.66L953 96.74L961.47 105L970.26 115L978.31 126L985.16 137L992.18 151L997.22 164L1002.34 181L1003.19 185L1002.84 186L924 199.21L922.5 198L918.43 184L915.16 176L910.23 167L904.61 159L898.18 152L891 145.78L884 140.76L875 135.64L866 131.82L852 127.68L840 125.79L829 124.92L819 125.08L805 126.65L796 128.68L784 132.56L775 136.53L766 141.48L754.04 150L746.23 157L738.82 165L732.7 173L724.8 186L719.64 197L715.59 208L711.88 222L709.82 234L708.64 246L708.65 263L709.72 274L711.64 285L714.7 296L721.99 313L726.71 321L732.42 329L743 340.27L750 346.11L759 352.25L768 357.1L778 361.31L796 366.29L815 368.49L825 368.39L835 367.36L846 365.33L858 361.33L867 357.15L879 349.39L890.14 339L897.29 330L903.37 320L909 307L908.71 306L907 305.4L842 297.86L841.43 297L841.78 293L847.86 241L849 238.9L1004 256.7L1004.82 258L1004.22 264L980.95 449L980 450.03L973 449.45L919 443.12L914.14 442L913.8 441L914.74 433L926.27 340L926 337.53L925 338.54L917.05 357L908.34 374L899.21 388L890.16 399L879 409.81L866 419.38L851 427.36L841 431.23L826 435.2L812 437.28L795 437.78L775 436.29L759 433.2L739 427.29L722 420.18L709 413.13L697 405.19L686 396.58L676 387.18L669 379.64L661.98 371L651.81 356L639.58 332L634.67 319L630.86 306L625.87 279L624.88 268L624.53 252L626.28 225L625 224.62L603 232.1L601.76 231L596.45 218L589.35 206L582.21 197L574 189.47L562 181.67L550 176.65L539 173.79L521 171.71L503 172.42L493 173.87L481 176.66L462 183.65L449 190.51L437 198.92L427 208.15L417.62 219L408.78 233L403.77 244L399.61 257L396.81 272L395.86 290L396.83 305L399.7 322L403.55 335L408.48 347L415.61 360L423 370.31L434 382.25L445 391.3L459 400.21L470 405.36L481 409.49L496 413.42L509 415.24L527 415.64L544 414.39L558 411.27L570 407.21L581 402.25L594 394.54L595 394.47L596.15 396L625.43 461L626.04 463L625 464.38L605 473.29L583 480.43L560 485.34L544 487.27L518 488.27L498 487.21L483 485.36L472 483.3L453 478.36L436 472.43L416 463.1L395 450.29L382 440.17L367.02 426L354 411L341.74 393L332.71 376L331 374.92L92 431.28L87 431.88L82.89 417L12.68 119L1.74 72L0.6 65L2 63.9L19 59.88L273.05 1Z" fill="currentColor" fill-rule="evenodd"/><polygon points="1048.3,91.1 1181.4,27.9 1233.4,134.0 1172.5,158.1 1194.4,209.7 1093.0,218.7" fill="#c06a45"/></svg><span>Sitio web de MUSICAM Ecuador</span></div>
-  <p class="eyebrow">En una lámina</p>
-  <h2 class="titular">El sitio está listo. Para publicarlo faltan <span class="alza">sus datos</span>.</h2>
-  <div class="tres">
-    <div><h3>Una experiencia propia</h3><p>La entrada va del silencio al sonido, con los pétalos del logo. Hecha solo para MUSICAM.</p></div>
-    <div><h3>Fiel a su presentación</h3><p>Cada texto, cifra y caso sale de su presentación de 2025. Lo que no estaba ahí, se lo preguntamos.</p></div>
-    <div><h3>Preparado para Google</h3><p>SEO, Google Analytics con permiso del visitante, páginas legales y carga en 1,3 segundos en un celular.</p></div>
-  </div>
-  <p class="nota-larga">Lo que falta: el dominio, los datos de contacto, la cuenta de Google de la empresa, los datos legales y algunos permisos. El detalle está en las últimas láminas.</p>
-  <p class="ver-sitio"><a href="sitio/">Ver el sitio en vivo</a></p>
-</section></div>
-<div class="hueco"><section class="lamina ">
-<div class="barra"><svg class="logo" viewBox="0 0 1238 489" role="img" aria-label="Equator Consulting Group"><path d="M273.05 1L277 0.22L278.28 1L294.25 70L294 71.15L291 72.31L99 116.9L97.76 118L113.86 188L115 189.37L164 178.42L310 143.86L311.43 145L312.38 149L326.93 214L132 260.1L131.32 262L132.6 268L149.3 341L150 341.91L155 341.26L312.6 304L312.67 282L313.8 267L315.76 254L318.78 241L327.34 216L327.56 214L329.17 212L335.67 199L342.74 187L349.67 177L359.46 165L371 153.17L380.3 145L391 136.9L405 127.94L421 119.49L432 114.61L445 109.77L463 104.66L477 101.64L497 98.94L523 98.14L539 98.8L555 100.75L571 103.77L585 107.65L597 111.8L609 116.94L621 123.41L632 130.67L641 137.85L652 148.21L653.32 147L661.8 133L670.64 121L679.34 111L689 101.4L699 92.91L713 82.68L726 74.81L736 69.73L748 64.63L762 59.77L777 55.83L794 52.71L804 51.52L824 50.65L844 51.56L854 52.7L867 54.82L883 58.73L896 62.93L910 68.55L922 74.55L934 81.82L946 90.66L953 96.74L961.47 105L970.26 115L978.31 126L985.16 137L992.18 151L997.22 164L1002.34 181L1003.19 185L1002.84 186L924 199.21L922.5 198L918.43 184L915.16 176L910.23 167L904.61 159L898.18 152L891 145.78L884 140.76L875 135.64L866 131.82L852 127.68L840 125.79L829 124.92L819 125.08L805 126.65L796 128.68L784 132.56L775 136.53L766 141.48L754.04 150L746.23 157L738.82 165L732.7 173L724.8 186L719.64 197L715.59 208L711.88 222L709.82 234L708.64 246L708.65 263L709.72 274L711.64 285L714.7 296L721.99 313L726.71 321L732.42 329L743 340.27L750 346.11L759 352.25L768 357.1L778 361.31L796 366.29L815 368.49L825 368.39L835 367.36L846 365.33L858 361.33L867 357.15L879 349.39L890.14 339L897.29 330L903.37 320L909 307L908.71 306L907 305.4L842 297.86L841.43 297L841.78 293L847.86 241L849 238.9L1004 256.7L1004.82 258L1004.22 264L980.95 449L980 450.03L973 449.45L919 443.12L914.14 442L913.8 441L914.74 433L926.27 340L926 337.53L925 338.54L917.05 357L908.34 374L899.21 388L890.16 399L879 409.81L866 419.38L851 427.36L841 431.23L826 435.2L812 437.28L795 437.78L775 436.29L759 433.2L739 427.29L722 420.18L709 413.13L697 405.19L686 396.58L676 387.18L669 379.64L661.98 371L651.81 356L639.58 332L634.67 319L630.86 306L625.87 279L624.88 268L624.53 252L626.28 225L625 224.62L603 232.1L601.76 231L596.45 218L589.35 206L582.21 197L574 189.47L562 181.67L550 176.65L539 173.79L521 171.71L503 172.42L493 173.87L481 176.66L462 183.65L449 190.51L437 198.92L427 208.15L417.62 219L408.78 233L403.77 244L399.61 257L396.81 272L395.86 290L396.83 305L399.7 322L403.55 335L408.48 347L415.61 360L423 370.31L434 382.25L445 391.3L459 400.21L470 405.36L481 409.49L496 413.42L509 415.24L527 415.64L544 414.39L558 411.27L570 407.21L581 402.25L594 394.54L595 394.47L596.15 396L625.43 461L626.04 463L625 464.38L605 473.29L583 480.43L560 485.34L544 487.27L518 488.27L498 487.21L483 485.36L472 483.3L453 478.36L436 472.43L416 463.1L395 450.29L382 440.17L367.02 426L354 411L341.74 393L332.71 376L331 374.92L92 431.28L87 431.88L82.89 417L12.68 119L1.74 72L0.6 65L2 63.9L19 59.88L273.05 1Z" fill="currentColor" fill-rule="evenodd"/><polygon points="1048.3,91.1 1181.4,27.9 1233.4,134.0 1172.5,158.1 1194.4,209.7 1093.0,218.7" fill="#c06a45"/></svg><span>Sitio web de MUSICAM Ecuador</span></div>
-  <div class="dos">
-    <div>
-      <p class="eyebrow">La entrada</p>
-      <h2 class="titular">Del silencio al <span class="alza">sonido</span>.</h2>
-      <p class="lead">Una línea quieta se abre en cinco ondas con los colores del logo. Los pétalos florecen cuando empieza la música y luego laten con el bajo.</p>
-      <ul class="usos">
-        <li><strong>Mouse o dedo</strong> sube el volumen donde pasa.</li>
-        <li><strong>Un toque</strong> da un golpe de música.</li>
-        <li><strong>Al bajar</strong> la música se apaga y empieza la página.</li>
-      </ul>
-      <p class="para-que"><strong>Para qué sirve:</strong> en tres segundos se entiende que MUSICAM es música y es marca. Es lo que la gente recuerda y comenta.</p>
+<body id="top">
+  <svg class="defs-petalos" width="0" height="0" aria-hidden="true" focusable="false"><defs><linearGradient id="pg0" gradientUnits="userSpaceOnUse" x1="250" y1="143" x2="36" y2="33"><stop offset="0" stop-color="#098c3e"/><stop offset="1" stop-color="#bad42f"/></linearGradient><path id="pt0" fill="url(#pg0)" d="M65.00 11.00C68.38 10.71 71.62 10.58 76.25 11.25C80.88 11.92 87.46 13.38 92.75 15.00C98.04 16.62 102.25 18.33 108.00 21.00C113.75 23.67 120.38 27.00 127.25 31.00C134.12 35.00 142.54 40.46 149.25 45.00C155.96 49.54 160.79 53.08 167.50 58.25C174.21 63.42 181.00 68.67 189.50 76.00C198.00 83.33 211.50 95.71 218.50 102.25C225.50 108.79 226.46 109.88 231.50 115.25C236.54 120.62 245.54 130.62 248.75 134.50C251.96 138.38 250.42 137.17 250.75 138.50C251.08 139.83 251.04 141.46 250.75 142.50C250.46 143.54 249.88 144.04 249.00 144.75C248.12 145.46 247.88 146.17 245.50 146.75C243.12 147.33 237.67 148.08 234.75 148.25C231.83 148.42 233.58 148.67 228.00 147.75C222.42 146.83 215.29 145.58 201.25 142.75C187.21 139.92 160.96 134.92 143.75 130.75C126.54 126.58 109.12 121.25 98.00 117.75C86.88 114.25 82.58 112.08 77.00 109.75C71.42 107.42 68.79 106.08 64.50 103.75C60.21 101.42 54.88 98.25 51.25 95.75C47.62 93.25 45.46 91.54 42.75 88.75C40.04 85.96 36.79 81.88 35.00 79.00C33.21 76.12 32.50 75.54 32.00 71.50C31.50 67.46 31.50 60.33 32.00 54.75C32.50 49.17 33.67 42.71 35.00 38.00C36.33 33.29 37.96 29.83 40.00 26.50C42.04 23.17 44.58 20.25 47.25 18.00C49.92 15.75 53.04 14.17 56.00 13.00C58.96 11.83 61.62 11.29 65.00 11.00Z"/><linearGradient id="pg1" gradientUnits="userSpaceOnUse" x1="267" y1="135" x2="233" y2="73"><stop offset="0" stop-color="#ec3f35"/><stop offset="1" stop-color="#e16644"/></linearGradient><path id="pt1" fill="url(#pg1)" d="M238.75 71.00C240.29 70.58 241.21 70.88 242.50 71.25C243.79 71.62 245.00 72.04 246.50 73.25C248.00 74.46 249.62 75.75 251.50 78.50C253.38 81.25 255.88 85.62 257.75 89.75C259.62 93.88 261.25 98.38 262.75 103.25C264.25 108.12 265.75 114.33 266.75 119.00C267.75 123.67 268.42 128.79 268.75 131.25C269.08 133.71 269.04 133.08 268.75 133.75C268.46 134.42 267.67 135.08 267.00 135.25C266.33 135.42 265.79 135.33 264.75 134.75C263.71 134.17 264.54 135.50 260.75 131.75C256.96 128.00 246.58 117.33 242.00 112.25C237.42 107.17 235.58 104.58 233.25 101.25C230.92 97.92 229.17 94.71 228.00 92.25C226.83 89.79 226.54 88.04 226.25 86.50C225.96 84.96 226.08 84.00 226.25 83.00C226.42 82.00 226.08 82.04 227.25 80.50C228.42 78.96 231.33 75.33 233.25 73.75C235.17 72.17 237.21 71.42 238.75 71.00Z"/><linearGradient id="pg2" gradientUnits="userSpaceOnUse" x1="250" y1="168" x2="12" y2="206"><stop offset="0" stop-color="#004b8b"/><stop offset="1" stop-color="#0097bd"/></linearGradient><path id="pt2" fill="url(#pg2)" d="M126.75 151.50C138.25 151.62 158.58 152.25 171.00 153.00C183.42 153.75 192.79 155.00 201.25 156.00C209.71 157.00 214.42 157.67 221.75 159.00C229.08 160.33 240.62 162.67 245.25 164.00C249.88 165.33 248.62 165.79 249.50 167.00C250.38 168.21 250.62 169.88 250.50 171.25C250.38 172.62 249.71 173.83 248.75 175.25C247.79 176.67 246.42 178.17 244.75 179.75C243.08 181.33 240.71 183.42 238.75 184.75C236.79 186.08 244.29 182.25 233.00 187.75C221.71 193.25 185.58 210.92 171.00 217.75C156.42 224.58 153.92 225.38 145.50 228.75C137.08 232.12 127.96 235.38 120.50 238.00C113.04 240.62 108.00 242.54 100.75 244.50C93.50 246.46 84.21 248.67 77.00 249.75C69.79 250.83 63.17 251.17 57.50 251.00C51.83 250.83 46.58 249.67 43.00 248.75C39.42 247.83 38.33 247.08 36.00 245.50C33.67 243.92 31.62 242.54 29.00 239.25C26.38 235.96 22.42 229.42 20.25 225.75C18.08 222.08 17.17 220.00 16.00 217.25C14.83 214.50 13.92 211.67 13.25 209.25C12.58 206.83 12.21 205.12 12.00 202.75C11.79 200.38 11.67 197.58 12.00 195.00C12.33 192.42 12.71 190.04 14.00 187.25C15.29 184.46 17.17 181.12 19.75 178.25C22.33 175.38 25.92 172.38 29.50 170.00C33.08 167.62 36.79 165.83 41.25 164.00C45.71 162.17 50.46 160.50 56.25 159.00C62.04 157.50 68.38 156.12 76.00 155.00C83.62 153.88 93.54 152.83 102.00 152.25C110.46 151.67 115.25 151.38 126.75 151.50Z"/><linearGradient id="pg3" gradientUnits="userSpaceOnUse" x1="271" y1="186" x2="140" y2="299"><stop offset="0" stop-color="#5b0d60"/><stop offset="1" stop-color="#a24196"/></linearGradient><path id="pt3" fill="url(#pg3)" d="M266.25 184.00C268.75 183.50 269.33 184.42 270.25 185.00C271.17 185.58 271.54 186.12 271.75 187.50C271.96 188.88 271.88 191.21 271.50 193.25C271.12 195.29 272.67 193.67 269.50 199.75C266.33 205.83 258.17 220.12 252.50 229.75C246.83 239.38 241.17 248.83 235.50 257.50C229.83 266.17 223.29 275.38 218.50 281.75C213.71 288.12 211.29 291.08 206.75 295.75C202.21 300.42 194.92 306.75 191.25 309.75C187.58 312.75 187.17 312.62 184.75 313.75C182.33 314.88 179.25 316.00 176.75 316.50C174.25 317.00 171.58 316.88 169.75 316.75C167.92 316.62 168.75 317.04 165.75 315.75C162.75 314.46 155.12 310.83 151.75 309.00C148.38 307.17 147.25 306.17 145.50 304.75C143.75 303.33 142.50 302.08 141.25 300.50C140.00 298.92 138.83 297.25 138.00 295.25C137.17 293.25 136.42 291.08 136.25 288.50C136.08 285.92 136.54 282.12 137.00 279.75C137.46 277.38 137.79 276.71 139.00 274.25C140.21 271.79 142.25 267.96 144.25 265.00C146.25 262.04 148.00 259.79 151.00 256.50C154.00 253.21 158.38 248.79 162.25 245.25C166.12 241.71 167.88 239.96 174.25 235.25C180.62 230.54 190.88 223.04 200.50 217.00C210.12 210.96 222.88 203.83 232.00 199.00C241.12 194.17 249.54 190.50 255.25 188.00C260.96 185.50 263.75 184.50 266.25 184.00Z"/></defs></svg>
+  <div class="progreso" aria-hidden="true"></div>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <header class="head head--sobre">
+    <div class="wrap head__inner">
+      <a class="head__logo" href="#top" aria-label="MUSICAM, inicio">
+        <img class="head__logo-oscuro" src="assets/musicam-logo.png" alt="MUSICAM, sensory marketing specialists" width="1144" height="326">
+        <img class="head__logo-claro" src="assets/musicam-logo-claro.png" alt="" width="1144" height="326">
+      </a>
+      <nav class="head__nav" aria-label="Secciones">
+        <a href="#musica">Por qué música</a>
+        <a href="#equipo">Equipo</a>
+        <a href="#plataforma">Plataforma</a>
+        <a href="#casos">Casos</a>
+        <a class="head__cta" href="#contacto">Contacto</a>
+      </nav>
     </div>
-    <img class="captura" src="img/entrada.jpg" alt="La entrada del sitio: logo de MUSICAM sobre ondas de colores" loading="lazy">
-  </div>
-</section></div>
-<div class="hueco"><section class="lamina ">
-<div class="barra"><svg class="logo" viewBox="0 0 1238 489" role="img" aria-label="Equator Consulting Group"><path d="M273.05 1L277 0.22L278.28 1L294.25 70L294 71.15L291 72.31L99 116.9L97.76 118L113.86 188L115 189.37L164 178.42L310 143.86L311.43 145L312.38 149L326.93 214L132 260.1L131.32 262L132.6 268L149.3 341L150 341.91L155 341.26L312.6 304L312.67 282L313.8 267L315.76 254L318.78 241L327.34 216L327.56 214L329.17 212L335.67 199L342.74 187L349.67 177L359.46 165L371 153.17L380.3 145L391 136.9L405 127.94L421 119.49L432 114.61L445 109.77L463 104.66L477 101.64L497 98.94L523 98.14L539 98.8L555 100.75L571 103.77L585 107.65L597 111.8L609 116.94L621 123.41L632 130.67L641 137.85L652 148.21L653.32 147L661.8 133L670.64 121L679.34 111L689 101.4L699 92.91L713 82.68L726 74.81L736 69.73L748 64.63L762 59.77L777 55.83L794 52.71L804 51.52L824 50.65L844 51.56L854 52.7L867 54.82L883 58.73L896 62.93L910 68.55L922 74.55L934 81.82L946 90.66L953 96.74L961.47 105L970.26 115L978.31 126L985.16 137L992.18 151L997.22 164L1002.34 181L1003.19 185L1002.84 186L924 199.21L922.5 198L918.43 184L915.16 176L910.23 167L904.61 159L898.18 152L891 145.78L884 140.76L875 135.64L866 131.82L852 127.68L840 125.79L829 124.92L819 125.08L805 126.65L796 128.68L784 132.56L775 136.53L766 141.48L754.04 150L746.23 157L738.82 165L732.7 173L724.8 186L719.64 197L715.59 208L711.88 222L709.82 234L708.64 246L708.65 263L709.72 274L711.64 285L714.7 296L721.99 313L726.71 321L732.42 329L743 340.27L750 346.11L759 352.25L768 357.1L778 361.31L796 366.29L815 368.49L825 368.39L835 367.36L846 365.33L858 361.33L867 357.15L879 349.39L890.14 339L897.29 330L903.37 320L909 307L908.71 306L907 305.4L842 297.86L841.43 297L841.78 293L847.86 241L849 238.9L1004 256.7L1004.82 258L1004.22 264L980.95 449L980 450.03L973 449.45L919 443.12L914.14 442L913.8 441L914.74 433L926.27 340L926 337.53L925 338.54L917.05 357L908.34 374L899.21 388L890.16 399L879 409.81L866 419.38L851 427.36L841 431.23L826 435.2L812 437.28L795 437.78L775 436.29L759 433.2L739 427.29L722 420.18L709 413.13L697 405.19L686 396.58L676 387.18L669 379.64L661.98 371L651.81 356L639.58 332L634.67 319L630.86 306L625.87 279L624.88 268L624.53 252L626.28 225L625 224.62L603 232.1L601.76 231L596.45 218L589.35 206L582.21 197L574 189.47L562 181.67L550 176.65L539 173.79L521 171.71L503 172.42L493 173.87L481 176.66L462 183.65L449 190.51L437 198.92L427 208.15L417.62 219L408.78 233L403.77 244L399.61 257L396.81 272L395.86 290L396.83 305L399.7 322L403.55 335L408.48 347L415.61 360L423 370.31L434 382.25L445 391.3L459 400.21L470 405.36L481 409.49L496 413.42L509 415.24L527 415.64L544 414.39L558 411.27L570 407.21L581 402.25L594 394.54L595 394.47L596.15 396L625.43 461L626.04 463L625 464.38L605 473.29L583 480.43L560 485.34L544 487.27L518 488.27L498 487.21L483 485.36L472 483.3L453 478.36L436 472.43L416 463.1L395 450.29L382 440.17L367.02 426L354 411L341.74 393L332.71 376L331 374.92L92 431.28L87 431.88L82.89 417L12.68 119L1.74 72L0.6 65L2 63.9L19 59.88L273.05 1Z" fill="currentColor" fill-rule="evenodd"/><polygon points="1048.3,91.1 1181.4,27.9 1233.4,134.0 1172.5,158.1 1194.4,209.7 1093.0,218.7" fill="#c06a45"/></svg><span>Sitio web de MUSICAM Ecuador</span></div>
-  <div class="dos">
-    <img class="captura" src="img/portada.jpg" alt="Portada con el abanico de pétalos" loading="lazy">
-    <div>
-      <p class="eyebrow">La marca en todo el sitio</p>
-      <h2 class="titular">Los pétalos del logo, en cada <span class="alza">sección</span>.</h2>
-      <p class="lead">Redibujamos los cuatro pétalos del logo en vector, con sus colores reales. Se abren en la portada, separan los servicios en la cinta y marcan cada lista.</p>
-      <p class="para-que"><strong>Para qué sirve:</strong> la marca se reconoce aunque el logo no esté a la vista, y el sitio se ve nítido en cualquier pantalla.</p>
+  </header>
+
+  <section class="splash" id="inicio" aria-label="MUSICAM, sensory marketing specialists">
+    <div class="luz" aria-hidden="true"></div>
+    <canvas class="sonido" aria-hidden="true"></canvas>
+    <div class="splash__marca">
+      <span class="splash__ventana">
+        <svg class="splash__logo" viewBox="0 0 1144 326" aria-hidden="true" focusable="false">
+          <g class="flor"><use href="#pt0" class="petalo" data-giro="-40.2"/><use href="#pt1" class="petalo" data-giro="-83.7"/><use href="#pt2" class="petalo" data-giro="0"/><use href="#pt3" class="petalo" data-giro="38.7"/></g>
+          <image class="splash__texto" href="assets/musicam-texto-claro.png" x="0" y="0" width="1144" height="326"/>
+        </svg>
+      </span>
     </div>
-  </div>
-</section></div>
-<div class="hueco"><section class="lamina ">
-<div class="barra"><svg class="logo" viewBox="0 0 1238 489" role="img" aria-label="Equator Consulting Group"><path d="M273.05 1L277 0.22L278.28 1L294.25 70L294 71.15L291 72.31L99 116.9L97.76 118L113.86 188L115 189.37L164 178.42L310 143.86L311.43 145L312.38 149L326.93 214L132 260.1L131.32 262L132.6 268L149.3 341L150 341.91L155 341.26L312.6 304L312.67 282L313.8 267L315.76 254L318.78 241L327.34 216L327.56 214L329.17 212L335.67 199L342.74 187L349.67 177L359.46 165L371 153.17L380.3 145L391 136.9L405 127.94L421 119.49L432 114.61L445 109.77L463 104.66L477 101.64L497 98.94L523 98.14L539 98.8L555 100.75L571 103.77L585 107.65L597 111.8L609 116.94L621 123.41L632 130.67L641 137.85L652 148.21L653.32 147L661.8 133L670.64 121L679.34 111L689 101.4L699 92.91L713 82.68L726 74.81L736 69.73L748 64.63L762 59.77L777 55.83L794 52.71L804 51.52L824 50.65L844 51.56L854 52.7L867 54.82L883 58.73L896 62.93L910 68.55L922 74.55L934 81.82L946 90.66L953 96.74L961.47 105L970.26 115L978.31 126L985.16 137L992.18 151L997.22 164L1002.34 181L1003.19 185L1002.84 186L924 199.21L922.5 198L918.43 184L915.16 176L910.23 167L904.61 159L898.18 152L891 145.78L884 140.76L875 135.64L866 131.82L852 127.68L840 125.79L829 124.92L819 125.08L805 126.65L796 128.68L784 132.56L775 136.53L766 141.48L754.04 150L746.23 157L738.82 165L732.7 173L724.8 186L719.64 197L715.59 208L711.88 222L709.82 234L708.64 246L708.65 263L709.72 274L711.64 285L714.7 296L721.99 313L726.71 321L732.42 329L743 340.27L750 346.11L759 352.25L768 357.1L778 361.31L796 366.29L815 368.49L825 368.39L835 367.36L846 365.33L858 361.33L867 357.15L879 349.39L890.14 339L897.29 330L903.37 320L909 307L908.71 306L907 305.4L842 297.86L841.43 297L841.78 293L847.86 241L849 238.9L1004 256.7L1004.82 258L1004.22 264L980.95 449L980 450.03L973 449.45L919 443.12L914.14 442L913.8 441L914.74 433L926.27 340L926 337.53L925 338.54L917.05 357L908.34 374L899.21 388L890.16 399L879 409.81L866 419.38L851 427.36L841 431.23L826 435.2L812 437.28L795 437.78L775 436.29L759 433.2L739 427.29L722 420.18L709 413.13L697 405.19L686 396.58L676 387.18L669 379.64L661.98 371L651.81 356L639.58 332L634.67 319L630.86 306L625.87 279L624.88 268L624.53 252L626.28 225L625 224.62L603 232.1L601.76 231L596.45 218L589.35 206L582.21 197L574 189.47L562 181.67L550 176.65L539 173.79L521 171.71L503 172.42L493 173.87L481 176.66L462 183.65L449 190.51L437 198.92L427 208.15L417.62 219L408.78 233L403.77 244L399.61 257L396.81 272L395.86 290L396.83 305L399.7 322L403.55 335L408.48 347L415.61 360L423 370.31L434 382.25L445 391.3L459 400.21L470 405.36L481 409.49L496 413.42L509 415.24L527 415.64L544 414.39L558 411.27L570 407.21L581 402.25L594 394.54L595 394.47L596.15 396L625.43 461L626.04 463L625 464.38L605 473.29L583 480.43L560 485.34L544 487.27L518 488.27L498 487.21L483 485.36L472 483.3L453 478.36L436 472.43L416 463.1L395 450.29L382 440.17L367.02 426L354 411L341.74 393L332.71 376L331 374.92L92 431.28L87 431.88L82.89 417L12.68 119L1.74 72L0.6 65L2 63.9L19 59.88L273.05 1Z" fill="currentColor" fill-rule="evenodd"/><polygon points="1048.3,91.1 1181.4,27.9 1233.4,134.0 1172.5,158.1 1194.4,209.7 1093.0,218.7" fill="#c06a45"/></svg><span>Sitio web de MUSICAM Ecuador</span></div>
-  <div class="dos">
-    <div>
-      <p class="eyebrow">Por qué la música</p>
-      <h2 class="titular">Las cifras de su presentación, con su <span class="alza">fuente</span>.</h2>
-      <p class="lead">Las seis cifras (35%, 14%, 96%, 67%, 88% y 85%) cuentan desde cero al aparecer, y cada una cita su estudio. Una cinta con sus servicios corre de lado a lado y se acelera con el scroll.</p>
-      <p class="para-que"><strong>Para qué sirve:</strong> convence a un dueño de local con datos, no con adjetivos. Citar la fuente le da credibilidad.</p>
+  </section>
+
+  <main id="contenido">
+
+    <section class="hero" aria-labelledby="hero-titulo">
+      <div class="wrap hero__inner">
+        <div class="hero__text">
+                    <h1 id="hero-titulo">Creamos experiencias que vinculan emocionalmente a los clientes con las marcas.</h1>
+          <p class="hero__lead" data-in>Con el objetivo de incrementar su valor y estimular sus ventas.</p>
+          <div class="hero__actions" data-in>
+            <a class="btn" href="#contacto">Contacto</a>
+            <a class="link" href="#casos">Ver casos de éxito</a>
+          </div>
+        </div>
+        <div class="hero__visual" aria-hidden="true">
+          <svg class="abanico" viewBox="0 0 290 330" focusable="false">
+            <g class="flor"><use href="#pt0" class="petalo" data-giro="-40.2"/><use href="#pt1" class="petalo" data-giro="-83.7"/><use href="#pt2" class="petalo" data-giro="0"/><use href="#pt3" class="petalo" data-giro="38.7"/></g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    
+    <canvas class="cuerda" aria-hidden="true"></canvas>
+    <section class="musica" id="musica" aria-labelledby="musica-titulo">
+      <div class="wrap">
+        <div class="musica__head">
+          <h2 id="musica-titulo" data-in>¿Por qué es tan importante la música?</h2>
+          <p class="quote" data-in>La música conecta con las emociones, y las emociones impulsan las decisiones de tus clientes.</p>
+        </div>
+        <div class="stats">
+<div class="stats__grupo"><h3 class="stats__titulo">Clientes</h3>
+<ul class="stats__lista" data-group>
+<li><span class="stat__n" data-count>35%</span><p>de los clientes permanecen más tiempo en una tienda si les gusta la música.</p><cite>Uncovering a musical myth, Heartbeats International, 2011</cite></li>
+<li><span class="stat__n" data-count>14%</span><p>de los clientes compra más si les gusta la música de la tienda.</p><cite>Uncovering a musical myth, Heartbeats International, 2011</cite></li>
+<li><span class="stat__n" data-count>96%</span><p>de los clientes recuerdan más a marcas con música que se ajusta a su identidad.</p><cite>North, Hargreaves y McKendrick, 1999</cite></li>
+<li><span class="stat__n" data-count>67%</span><p>de los clientes percibe el establecimiento más moderno si les gusta la música.</p><cite>Vision Critical, 2012</cite></li>
+</ul></div>
+<div class="stats__grupo"><h3 class="stats__titulo">Trabajadores</h3>
+<ul class="stats__lista" data-group>
+<li><span class="stat__n" data-count>88%</span><p>de los trabajadores se mostraron más eficientes cuando escuchaban música.</p><cite>Vision Critical, 2012</cite></li>
+<li><span class="stat__n" data-count>85%</span><p>de los trabajadores considera que la música mejora el ambiente de trabajo.</p><cite>Vision Critical, 2012</cite></li>
+</ul></div>
+</div>
+      </div>
+    </section>
+
+    <canvas class="cuerda" aria-hidden="true"></canvas>
+    <section class="pieza" id="equipo" aria-labelledby="equipo-titulo">
+      <div class="wrap pieza__inner">
+        <figure class="pieza__media" data-in>
+          <img src="assets/equipo-rm8.png" alt="Equipo reproductor RM8 de MUSICAM" width="439" height="197" loading="lazy">
+        </figure>
+        <div class="pieza__text">
+          <p class="eyebrow" data-in>Equipo reproductor</p>
+<h2 id="equipo-titulo" data-in>RM8</h2>
+<dl class="ficha" data-in>
+<div><dt>Actualización</dt><dd>Vía ADSL, con descarga en el disco duro del equipo, que almacena los contenidos para su reproducción.</dd></div>
+<div><dt>Disco duro</dt><dd>Ampliable. Permite personalizar al máximo el contenido.</dd></div>
+<div><dt>Publicidad</dt><dd>Gestión de campañas: inserción de cuñas y mensajes corporativos.</dd></div>
+<div><dt>Programación</dt><dd>Mezcla de canales por franjas horarias y días de la semana.</dd></div>
+<div><dt>Funcionamiento</dt><dd>Sistema 100% automatizado.</dd></div>
+</dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="rmx" id="plataforma" aria-labelledby="plataforma-titulo">
+      <div class="wrap rmx__inner">
+        <div class="rmx__fijo">
+          <p class="eyebrow" data-in>Solución de descarga</p>
+          <h2 id="plataforma-titulo" data-in>Plataforma RMX</h2>
+          <p class="rmx__lead" data-in>Nuestros equipos son gestionados a través de nuestra plataforma, con la cual tendrá acceso a toda su solución de comunicación: contenidos musicales, campañas publicitarias y Radio In Store.</p>
+          <p class="rmx__incluye" data-in><span class="rmx__punto" aria-hidden="true"></span>La contratación incluye formación gratuita in situ para el uso de la plataforma.</p>
+        </div>
+        <div class="rmx__lista">
+          <h3 class="rmx__sub">La herramienta permite</h3>
+          <ol class="indice">
+            <li class="indice__fila">
+              <h4 class="indice__nombre"><span>Acceso remoto a los equipos</span></h4>
+              <p class="indice__texto">Visualizar los equipos de manera independiente y ver el número de canales asignado a cada uno.</p>
+            </li>
+            <li class="indice__fila">
+              <h4 class="indice__nombre"><span>Control de la playlist</span></h4>
+              <p class="indice__texto">Consultar el contenido musical que va a sonar en cada momento.</p>
+            </li>
+            <li class="indice__fila">
+              <h4 class="indice__nombre"><span>Mezcla de canales</span></h4>
+              <p class="indice__texto">En la proporción que queramos. Un sistema inteligente evita la duplicidad de temas al mezclar canales.</p>
+            </li>
+            <li class="indice__fila">
+              <h4 class="indice__nombre"><span>Programación por franjas</span></h4>
+              <p class="indice__texto">Por franjas horarias y días de la semana.</p>
+            </li>
+            <li class="indice__fila">
+              <h4 class="indice__nombre"><span>Caducidad de programas</span></h4>
+              <p class="indice__texto">El usuario ajusta la fecha de caducidad de los canales para las programaciones especiales: villancicos en Navidad u otras festividades.</p>
+            </li>
+            <li class="indice__fila">
+              <h4 class="indice__nombre"><span>Programación ON/OFF</span></h4>
+              <p class="indice__texto">Planificación del periodo de encendido y apagado de la música, totalmente automatizada.</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="casos" id="casos" aria-labelledby="casos-titulo">
+      <div class="casos__diag" aria-hidden="true"></div>
+      <div class="wrap">
+        <h2 id="casos-titulo" data-in>Casos de éxito</h2>
+        <div class="pistas">
+          <article class="pista" style="--c: var(--p1)">
+            <h3 class="pista__nombre"><span>Noé sushi bar</span></h3>
+            <div class="pista__cuerpo">
+              <p class="pista__suena"><canvas class="pista__onda" aria-hidden="true"></canvas><span>Canal Noé</span></p>
+              <p class="pista__desc">Canal personalizado, mezcla de indie pop y rock.</p>
+              
+              <ul class="pista__creditos"><li>Audiobranding</li><li>Música para eventos especiales</li><li>Música para festividades</li></ul>
+            </div>
+          </article>
+          <article class="pista" style="--c: var(--p2)">
+            <h3 class="pista__nombre"><span>Inditex</span></h3>
+            <div class="pista__cuerpo">
+              <p class="pista__suena"><canvas class="pista__onda" aria-hidden="true"></canvas><span>Canal Inditex</span></p>
+              <p class="pista__desc">Globalización. Canal personalizado.</p>
+              <dl class="pista__cifras"><div><dt data-count>549</dt><dd>tiendas</dd></div><div><dt data-count>39</dt><dd>países</dd></div></dl>
+              <ul class="pista__creditos"><li>Acciones especiales</li><li>Alquiler de equipos de megafonía para ambientación musical de eventos</li></ul>
+            </div>
+          </article>
+          <article class="pista" style="--c: var(--p4)">
+            <h3 class="pista__nombre"><span>Mall El Jardín</span></h3>
+            <div class="pista__cuerpo">
+              <p class="pista__suena"><canvas class="pista__onda" aria-hidden="true"></canvas><span>Canal El Jardín</span></p>
+              <p class="pista__desc">Hits &amp; Tops, Musicam Select y Top Actual.</p>
+              
+              <ul class="pista__creditos"><li>Radio In Store</li><li>Gestión de publicidad</li><li>Segmentación</li><li>Diferentes idiomas</li><li>Promociones</li></ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <canvas class="cuerda" aria-hidden="true"></canvas>
+    <section class="red" aria-labelledby="red-titulo">
+      <div class="wrap red__inner">
+        <div>
+          <h2 id="red-titulo" data-in>Presentes en 78 países desde 1966, con más de 1000 puntos en Ecuador.</h2>
+          <p data-in>Nuestras oficinas están en Ecuador; Madrid, España; y Los Ángeles, Estados Unidos.</p>
+        </div>
+        <ul class="marcas" data-in aria-label="Marcas">
+          <li><img src="assets/soundmachine-logo.png" alt="SoundMachine" width="920" height="136" loading="lazy"></li>
+          <li><img src="assets/bloop-logo.png" alt="The bloop, Marketing Experience" width="716" height="245" loading="lazy"></li>
+        </ul>
+      </div>
+    </section>
+
+    <canvas class="cuerda" aria-hidden="true"></canvas>
+    <section class="contacto" id="contacto" aria-labelledby="contacto-titulo">
+      <div class="wrap contacto__inner">
+        <h2 id="contacto-titulo" data-in>Contacto</h2>
+        <!-- BORRADOR: faltan los datos de contacto en Ecuador. Ver DATOS.md, pregunta 1. -->
+<dl class="ficha ficha--contacto" data-in>
+<div><dt>WhatsApp</dt><dd><span class="falta">Por confirmar</span></dd></div>
+<div><dt>Teléfono</dt><dd><span class="falta">Por confirmar</span></dd></div>
+<div><dt>Correo</dt><dd><span class="falta">Por confirmar</span></dd></div>
+<div><dt>Oficinas</dt><dd>Ecuador (<span class="falta">dirección por confirmar</span>); Madrid, España; y Los Ángeles, Estados Unidos.</dd></div>
+</dl>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <div class="foot__grid">
+        <div class="foot__marca">
+          <img class="foot__logo" src="assets/musicam-logo.png" alt="MUSICAM, sensory marketing specialists" width="1144" height="326" loading="lazy">
+          <p>Creamos experiencias que vinculan emocionalmente a los clientes con las marcas.</p>
+        </div>
+        <nav class="foot__col" aria-label="Secciones del sitio">
+          <p class="foot__titulo">Sitio</p>
+          <ul>
+            <li><a href="#musica">Por qué música</a></li>
+            <li><a href="#equipo">Equipo RM8</a></li>
+            <li><a href="#plataforma">Plataforma RMX</a></li>
+            <li><a href="#casos">Casos de éxito</a></li>
+          </ul>
+        </nav>
+        <div class="foot__col">
+          <p class="foot__titulo">Contacto</p>
+          <ul>
+            <li><span class="falta">Teléfono, correo y dirección por confirmar</span></li>
+            <li>Oficinas en Ecuador, Madrid y Los Ángeles</li>
+          </ul>
+        </div>
+        <nav class="foot__col" aria-label="Información legal">
+          <p class="foot__titulo">Legal</p>
+          <ul>
+            <li><a href="aviso-legal.html">Aviso legal</a></li>
+            <li><a href="privacidad.html">Política de privacidad</a></li>
+            <li><a href="cookies.html">Política de cookies</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="foot__base">
+        <p class="foot__fila">
+          <span>© 2026 MUSICAM <span aria-hidden="true">·</span> <a href="#top">Volver arriba</a></span>
+          <a class="foot__credit" href="https://equatorcg.com" aria-label="Sitio hecho por ECG">
+            <span>Sitio por</span>
+            <span class="ecg-mark" aria-hidden="true"></span>
+          </a>
+        </p>
+      </div>
     </div>
-    <img class="captura" src="img/cifras.jpg" alt="Cifras de la portada y cinta de servicios" loading="lazy">
-  </div>
-</section></div>
-<div class="hueco"><section class="lamina ">
-<div class="barra"><svg class="logo" viewBox="0 0 1238 489" role="img" aria-label="Equator Consulting Group"><path d="M273.05 1L277 0.22L278.28 1L294.25 70L294 71.15L291 72.31L99 116.9L97.76 118L113.86 188L115 189.37L164 178.42L310 143.86L311.43 145L312.38 149L326.93 214L132 260.1L131.32 262L132.6 268L149.3 341L150 341.91L155 341.26L312.6 304L312.67 282L313.8 267L315.76 254L318.78 241L327.34 216L327.56 214L329.17 212L335.67 199L342.74 187L349.67 177L359.46 165L371 153.17L380.3 145L391 136.9L405 127.94L421 119.49L432 114.61L445 109.77L463 104.66L477 101.64L497 98.94L523 98.14L539 98.8L555 100.75L571 103.77L585 107.65L597 111.8L609 116.94L621 123.41L632 130.67L641 137.85L652 148.21L653.32 147L661.8 133L670.64 121L679.34 111L689 101.4L699 92.91L713 82.68L726 74.81L736 69.73L748 64.63L762 59.77L777 55.83L794 52.71L804 51.52L824 50.65L844 51.56L854 52.7L867 54.82L883 58.73L896 62.93L910 68.55L922 74.55L934 81.82L946 90.66L953 96.74L961.47 105L970.26 115L978.31 126L985.16 137L992.18 151L997.22 164L1002.34 181L1003.19 185L1002.84 186L924 199.21L922.5 198L918.43 184L915.16 176L910.23 167L904.61 159L898.18 152L891 145.78L884 140.76L875 135.64L866 131.82L852 127.68L840 125.79L829 124.92L819 125.08L805 126.65L796 128.68L784 132.56L775 136.53L766 141.48L754.04 150L746.23 157L738.82 165L732.7 173L724.8 186L719.64 197L715.59 208L711.88 222L709.82 234L708.64 246L708.65 263L709.72 274L711.64 285L714.7 296L721.99 313L726.71 321L732.42 329L743 340.27L750 346.11L759 352.25L768 357.1L778 361.31L796 366.29L815 368.49L825 368.39L835 367.36L846 365.33L858 361.33L867 357.15L879 349.39L890.14 339L897.29 330L903.37 320L909 307L908.71 306L907 305.4L842 297.86L841.43 297L841.78 293L847.86 241L849 238.9L1004 256.7L1004.82 258L1004.22 264L980.95 449L980 450.03L973 449.45L919 443.12L914.14 442L913.8 441L914.74 433L926.27 340L926 337.53L925 338.54L917.05 357L908.34 374L899.21 388L890.16 399L879 409.81L866 419.38L851 427.36L841 431.23L826 435.2L812 437.28L795 437.78L775 436.29L759 433.2L739 427.29L722 420.18L709 413.13L697 405.19L686 396.58L676 387.18L669 379.64L661.98 371L651.81 356L639.58 332L634.67 319L630.86 306L625.87 279L624.88 268L624.53 252L626.28 225L625 224.62L603 232.1L601.76 231L596.45 218L589.35 206L582.21 197L574 189.47L562 181.67L550 176.65L539 173.79L521 171.71L503 172.42L493 173.87L481 176.66L462 183.65L449 190.51L437 198.92L427 208.15L417.62 219L408.78 233L403.77 244L399.61 257L396.81 272L395.86 290L396.83 305L399.7 322L403.55 335L408.48 347L415.61 360L423 370.31L434 382.25L445 391.3L459 400.21L470 405.36L481 409.49L496 413.42L509 415.24L527 415.64L544 414.39L558 411.27L570 407.21L581 402.25L594 394.54L595 394.47L596.15 396L625.43 461L626.04 463L625 464.38L605 473.29L583 480.43L560 485.34L544 487.27L518 488.27L498 487.21L483 485.36L472 483.3L453 478.36L436 472.43L416 463.1L395 450.29L382 440.17L367.02 426L354 411L341.74 393L332.71 376L331 374.92L92 431.28L87 431.88L82.89 417L12.68 119L1.74 72L0.6 65L2 63.9L19 59.88L273.05 1Z" fill="currentColor" fill-rule="evenodd"/><polygon points="1048.3,91.1 1181.4,27.9 1233.4,134.0 1172.5,158.1 1194.4,209.7 1093.0,218.7" fill="#c06a45"/></svg><span>Sitio web de MUSICAM Ecuador</span></div>
-  <div class="dos">
-    <img class="captura" src="img/rmx.jpg" alt="Sección Plataforma RMX con el índice de funciones" loading="lazy">
-    <div>
-      <p class="eyebrow">Equipo RM8 y plataforma RMX</p>
-      <h2 class="titular">El producto, explicado de a una <span class="alza">idea</span>.</h2>
-      <p class="lead">El RM8 con su ficha técnica. La plataforma RMX con sus seis funciones: la que pasa por el centro de la pantalla se enciende y las demás se apagan.</p>
-      <p class="para-que"><strong>Para qué sirve:</strong> quien no conoce el servicio entiende cómo funciona sin leer un catálogo. La formación gratuita in situ queda a la vista.</p>
-    </div>
-  </div>
-</section></div>
-<div class="hueco"><section class="lamina ">
-<div class="barra"><svg class="logo" viewBox="0 0 1238 489" role="img" aria-label="Equator Consulting Group"><path d="M273.05 1L277 0.22L278.28 1L294.25 70L294 71.15L291 72.31L99 116.9L97.76 118L113.86 188L115 189.37L164 178.42L310 143.86L311.43 145L312.38 149L326.93 214L132 260.1L131.32 262L132.6 268L149.3 341L150 341.91L155 341.26L312.6 304L312.67 282L313.8 267L315.76 254L318.78 241L327.34 216L327.56 214L329.17 212L335.67 199L342.74 187L349.67 177L359.46 165L371 153.17L380.3 145L391 136.9L405 127.94L421 119.49L432 114.61L445 109.77L463 104.66L477 101.64L497 98.94L523 98.14L539 98.8L555 100.75L571 103.77L585 107.65L597 111.8L609 116.94L621 123.41L632 130.67L641 137.85L652 148.21L653.32 147L661.8 133L670.64 121L679.34 111L689 101.4L699 92.91L713 82.68L726 74.81L736 69.73L748 64.63L762 59.77L777 55.83L794 52.71L804 51.52L824 50.65L844 51.56L854 52.7L867 54.82L883 58.73L896 62.93L910 68.55L922 74.55L934 81.82L946 90.66L953 96.74L961.47 105L970.26 115L978.31 126L985.16 137L992.18 151L997.22 164L1002.34 181L1003.19 185L1002.84 186L924 199.21L922.5 198L918.43 184L915.16 176L910.23 167L904.61 159L898.18 152L891 145.78L884 140.76L875 135.64L866 131.82L852 127.68L840 125.79L829 124.92L819 125.08L805 126.65L796 128.68L784 132.56L775 136.53L766 141.48L754.04 150L746.23 157L738.82 165L732.7 173L724.8 186L719.64 197L715.59 208L711.88 222L709.82 234L708.64 246L708.65 263L709.72 274L711.64 285L714.7 296L721.99 313L726.71 321L732.42 329L743 340.27L750 346.11L759 352.25L768 357.1L778 361.31L796 366.29L815 368.49L825 368.39L835 367.36L846 365.33L858 361.33L867 357.15L879 349.39L890.14 339L897.29 330L903.37 320L909 307L908.71 306L907 305.4L842 297.86L841.43 297L841.78 293L847.86 241L849 238.9L1004 256.7L1004.82 258L1004.22 264L980.95 449L980 450.03L973 449.45L919 443.12L914.14 442L913.8 441L914.74 433L926.27 340L926 337.53L925 338.54L917.05 357L908.34 374L899.21 388L890.16 399L879 409.81L866 419.38L851 427.36L841 431.23L826 435.2L812 437.28L795 437.78L775 436.29L759 433.2L739 427.29L722 420.18L709 413.13L697 405.19L686 396.58L676 387.18L669 379.64L661.98 371L651.81 356L639.58 332L634.67 319L630.86 306L625.87 279L624.88 268L624.53 252L626.28 225L625 224.62L603 232.1L601.76 231L596.45 218L589.35 206L582.21 197L574 189.47L562 181.67L550 176.65L539 173.79L521 171.71L503 172.42L493 173.87L481 176.66L462 183.65L449 190.51L437 198.92L427 208.15L417.62 219L408.78 233L403.77 244L399.61 257L396.81 272L395.86 290L396.83 305L399.7 322L403.55 335L408.48 347L415.61 360L423 370.31L434 382.25L445 391.3L459 400.21L470 405.36L481 409.49L496 413.42L509 415.24L527 415.64L544 414.39L558 411.27L570 407.21L581 402.25L594 394.54L595 394.47L596.15 396L625.43 461L626.04 463L625 464.38L605 473.29L583 480.43L560 485.34L544 487.27L518 488.27L498 487.21L483 485.36L472 483.3L453 478.36L436 472.43L416 463.1L395 450.29L382 440.17L367.02 426L354 411L341.74 393L332.71 376L331 374.92L92 431.28L87 431.88L82.89 417L12.68 119L1.74 72L0.6 65L2 63.9L19 59.88L273.05 1Z" fill="currentColor" fill-rule="evenodd"/><polygon points="1048.3,91.1 1181.4,27.9 1233.4,134.0 1172.5,158.1 1194.4,209.7 1093.0,218.7" fill="#c06a45"/></svg><span>Sitio web de MUSICAM Ecuador</span></div>
-  <div class="dos">
-    <div>
-      <p class="eyebrow">Casos de éxito</p>
-      <h2 class="titular">Cada cliente, como una pista que <span class="alza">suena</span>.</h2>
-      <p class="lead">Noé sushi bar, Inditex y Mall El Jardín. El nombre a lo ancho, su canal sonando con una onda de su color, y en Inditex, 549 tiendas y 39 países en grande.</p>
-      <p class="para-que"><strong>Para qué sirve:</strong> muestra que marcas grandes ya confían en MUSICAM, y eso ayuda a que un local nuevo confíe.</p>
-      <p class="aviso">Antes de publicar necesitamos el permiso de cada cliente para nombrarlo.</p>
-    </div>
-    <img class="captura" src="img/casos.jpg" alt="Casos de éxito presentados como pistas" loading="lazy">
-  </div>
-</section></div>
-<div class="hueco"><section class="lamina ">
-<div class="barra"><svg class="logo" viewBox="0 0 1238 489" role="img" aria-label="Equator Consulting Group"><path d="M273.05 1L277 0.22L278.28 1L294.25 70L294 71.15L291 72.31L99 116.9L97.76 118L113.86 188L115 189.37L164 178.42L310 143.86L311.43 145L312.38 149L326.93 214L132 260.1L131.32 262L132.6 268L149.3 341L150 341.91L155 341.26L312.6 304L312.67 282L313.8 267L315.76 254L318.78 241L327.34 216L327.56 214L329.17 212L335.67 199L342.74 187L349.67 177L359.46 165L371 153.17L380.3 145L391 136.9L405 127.94L421 119.49L432 114.61L445 109.77L463 104.66L477 101.64L497 98.94L523 98.14L539 98.8L555 100.75L571 103.77L585 107.65L597 111.8L609 116.94L621 123.41L632 130.67L641 137.85L652 148.21L653.32 147L661.8 133L670.64 121L679.34 111L689 101.4L699 92.91L713 82.68L726 74.81L736 69.73L748 64.63L762 59.77L777 55.83L794 52.71L804 51.52L824 50.65L844 51.56L854 52.7L867 54.82L883 58.73L896 62.93L910 68.55L922 74.55L934 81.82L946 90.66L953 96.74L961.47 105L970.26 115L978.31 126L985.16 137L992.18 151L997.22 164L1002.34 181L1003.19 185L1002.84 186L924 199.21L922.5 198L918.43 184L915.16 176L910.23 167L904.61 159L898.18 152L891 145.78L884 140.76L875 135.64L866 131.82L852 127.68L840 125.79L829 124.92L819 125.08L805 126.65L796 128.68L784 132.56L775 136.53L766 141.48L754.04 150L746.23 157L738.82 165L732.7 173L724.8 186L719.64 197L715.59 208L711.88 222L709.82 234L708.64 246L708.65 263L709.72 274L711.64 285L714.7 296L721.99 313L726.71 321L732.42 329L743 340.27L750 346.11L759 352.25L768 357.1L778 361.31L796 366.29L815 368.49L825 368.39L835 367.36L846 365.33L858 361.33L867 357.15L879 349.39L890.14 339L897.29 330L903.37 320L909 307L908.71 306L907 305.4L842 297.86L841.43 297L841.78 293L847.86 241L849 238.9L1004 256.7L1004.82 258L1004.22 264L980.95 449L980 450.03L973 449.45L919 443.12L914.14 442L913.8 441L914.74 433L926.27 340L926 337.53L925 338.54L917.05 357L908.34 374L899.21 388L890.16 399L879 409.81L866 419.38L851 427.36L841 431.23L826 435.2L812 437.28L795 437.78L775 436.29L759 433.2L739 427.29L722 420.18L709 413.13L697 405.19L686 396.58L676 387.18L669 379.64L661.98 371L651.81 356L639.58 332L634.67 319L630.86 306L625.87 279L624.88 268L624.53 252L626.28 225L625 224.62L603 232.1L601.76 231L596.45 218L589.35 206L582.21 197L574 189.47L562 181.67L550 176.65L539 173.79L521 171.71L503 172.42L493 173.87L481 176.66L462 183.65L449 190.51L437 198.92L427 208.15L417.62 219L408.78 233L403.77 244L399.61 257L396.81 272L395.86 290L396.83 305L399.7 322L403.55 335L408.48 347L415.61 360L423 370.31L434 382.25L445 391.3L459 400.21L470 405.36L481 409.49L496 413.42L509 415.24L527 415.64L544 414.39L558 411.27L570 407.21L581 402.25L594 394.54L595 394.47L596.15 396L625.43 461L626.04 463L625 464.38L605 473.29L583 480.43L560 485.34L544 487.27L518 488.27L498 487.21L483 485.36L472 483.3L453 478.36L436 472.43L416 463.1L395 450.29L382 440.17L367.02 426L354 411L341.74 393L332.71 376L331 374.92L92 431.28L87 431.88L82.89 417L12.68 119L1.74 72L0.6 65L2 63.9L19 59.88L273.05 1Z" fill="currentColor" fill-rule="evenodd"/><polygon points="1048.3,91.1 1181.4,27.9 1233.4,134.0 1172.5,158.1 1194.4,209.7 1093.0,218.7" fill="#c06a45"/></svg><span>Sitio web de MUSICAM Ecuador</span></div>
-  <p class="eyebrow">Celular, iPad y computadora</p>
-  <h2 class="titular">La misma experiencia en todas las <span class="alza">pantallas</span>.</h2>
-  <div class="aparatos">
-    <img class="tel" src="img/celular-entrada.jpg" alt="La entrada en un celular" loading="lazy">
-    <img class="tel" src="img/celular-casos.jpg" alt="Los casos en un celular" loading="lazy">
-    <img class="tab" src="img/ipad-entrada.jpg" alt="La entrada en un iPad" loading="lazy">
-    <div class="texto-aparatos">
-      <p>En celular el dedo hace lo que hace el mouse: arrastrar sobre las ondas, tocar para dar un golpe, pulsar las líneas entre secciones.</p>
-      <p>Sin mouse, la luz se pasea sola para que la entrada nunca se vea quieta.</p>
-      <p class="para-que"><strong>Para qué sirve:</strong> el enlace se va a compartir por WhatsApp e Instagram, y ahí se abre en el celular.</p>
-    </div>
-  </div>
-</section></div>
-<div class="hueco"><section class="lamina ">
-<div class="barra"><svg class="logo" viewBox="0 0 1238 489" role="img" aria-label="Equator Consulting Group"><path d="M273.05 1L277 0.22L278.28 1L294.25 70L294 71.15L291 72.31L99 116.9L97.76 118L113.86 188L115 189.37L164 178.42L310 143.86L311.43 145L312.38 149L326.93 214L132 260.1L131.32 262L132.6 268L149.3 341L150 341.91L155 341.26L312.6 304L312.67 282L313.8 267L315.76 254L318.78 241L327.34 216L327.56 214L329.17 212L335.67 199L342.74 187L349.67 177L359.46 165L371 153.17L380.3 145L391 136.9L405 127.94L421 119.49L432 114.61L445 109.77L463 104.66L477 101.64L497 98.94L523 98.14L539 98.8L555 100.75L571 103.77L585 107.65L597 111.8L609 116.94L621 123.41L632 130.67L641 137.85L652 148.21L653.32 147L661.8 133L670.64 121L679.34 111L689 101.4L699 92.91L713 82.68L726 74.81L736 69.73L748 64.63L762 59.77L777 55.83L794 52.71L804 51.52L824 50.65L844 51.56L854 52.7L867 54.82L883 58.73L896 62.93L910 68.55L922 74.55L934 81.82L946 90.66L953 96.74L961.47 105L970.26 115L978.31 126L985.16 137L992.18 151L997.22 164L1002.34 181L1003.19 185L1002.84 186L924 199.21L922.5 198L918.43 184L915.16 176L910.23 167L904.61 159L898.18 152L891 145.78L884 140.76L875 135.64L866 131.82L852 127.68L840 125.79L829 124.92L819 125.08L805 126.65L796 128.68L784 132.56L775 136.53L766 141.48L754.04 150L746.23 157L738.82 165L732.7 173L724.8 186L719.64 197L715.59 208L711.88 222L709.82 234L708.64 246L708.65 263L709.72 274L711.64 285L714.7 296L721.99 313L726.71 321L732.42 329L743 340.27L750 346.11L759 352.25L768 357.1L778 361.31L796 366.29L815 368.49L825 368.39L835 367.36L846 365.33L858 361.33L867 357.15L879 349.39L890.14 339L897.29 330L903.37 320L909 307L908.71 306L907 305.4L842 297.86L841.43 297L841.78 293L847.86 241L849 238.9L1004 256.7L1004.82 258L1004.22 264L980.95 449L980 450.03L973 449.45L919 443.12L914.14 442L913.8 441L914.74 433L926.27 340L926 337.53L925 338.54L917.05 357L908.34 374L899.21 388L890.16 399L879 409.81L866 419.38L851 427.36L841 431.23L826 435.2L812 437.28L795 437.78L775 436.29L759 433.2L739 427.29L722 420.18L709 413.13L697 405.19L686 396.58L676 387.18L669 379.64L661.98 371L651.81 356L639.58 332L634.67 319L630.86 306L625.87 279L624.88 268L624.53 252L626.28 225L625 224.62L603 232.1L601.76 231L596.45 218L589.35 206L582.21 197L574 189.47L562 181.67L550 176.65L539 173.79L521 171.71L503 172.42L493 173.87L481 176.66L462 183.65L449 190.51L437 198.92L427 208.15L417.62 219L408.78 233L403.77 244L399.61 257L396.81 272L395.86 290L396.83 305L399.7 322L403.55 335L408.48 347L415.61 360L423 370.31L434 382.25L445 391.3L459 400.21L470 405.36L481 409.49L496 413.42L509 415.24L527 415.64L544 414.39L558 411.27L570 407.21L581 402.25L594 394.54L595 394.47L596.15 396L625.43 461L626.04 463L625 464.38L605 473.29L583 480.43L560 485.34L544 487.27L518 488.27L498 487.21L483 485.36L472 483.3L453 478.36L436 472.43L416 463.1L395 450.29L382 440.17L367.02 426L354 411L341.74 393L332.71 376L331 374.92L92 431.28L87 431.88L82.89 417L12.68 119L1.74 72L0.6 65L2 63.9L19 59.88L273.05 1Z" fill="currentColor" fill-rule="evenodd"/><polygon points="1048.3,91.1 1181.4,27.9 1233.4,134.0 1172.5,158.1 1194.4,209.7 1093.0,218.7" fill="#c06a45"/></svg><span>Sitio web de MUSICAM Ecuador</span></div>
-  <p class="eyebrow">SEO, para aparecer en Google</p>
-  <h2 class="titular">Qué trae el sitio y para qué sirve <span class="alza">cada cosa</span>.</h2>
-  <div class="dos dos--tabla">
-    <ul class="lista">
-      <li><strong>Título y descripción</strong><p>Lo que Google muestra en los resultados: «MUSICAM Ecuador | Ambientación musical y audiobranding».</p></li>
-      <li><strong>Imagen al compartir</strong><p>Al mandar el enlace por WhatsApp o LinkedIn sale la imagen de la derecha, no un cuadro vacío.</p></li>
-      <li><strong>Ficha de empresa</strong><p>Le dice a Google quién es MUSICAM y a qué se dedica (datos estructurados).</p></li>
-      <li><strong>Mapa del sitio</strong><p>La lista de páginas que Google recorre. Se envía desde Search Console.</p></li>
-      <li><strong>Velocidad</strong><p>Google prioriza los sitios rápidos. Este carga en 1,3 s en un celular con 4G lento.</p></li>
-    </ul>
-    <figure class="figura"><img class="captura" src="img/compartir.jpg" alt="Imagen que aparece al compartir el enlace" loading="lazy"><figcaption>Así se ve el enlace al compartirlo.</figcaption></figure>
-  </div>
-</section></div>
-<div class="hueco"><section class="lamina ">
-<div class="barra"><svg class="logo" viewBox="0 0 1238 489" role="img" aria-label="Equator Consulting Group"><path d="M273.05 1L277 0.22L278.28 1L294.25 70L294 71.15L291 72.31L99 116.9L97.76 118L113.86 188L115 189.37L164 178.42L310 143.86L311.43 145L312.38 149L326.93 214L132 260.1L131.32 262L132.6 268L149.3 341L150 341.91L155 341.26L312.6 304L312.67 282L313.8 267L315.76 254L318.78 241L327.34 216L327.56 214L329.17 212L335.67 199L342.74 187L349.67 177L359.46 165L371 153.17L380.3 145L391 136.9L405 127.94L421 119.49L432 114.61L445 109.77L463 104.66L477 101.64L497 98.94L523 98.14L539 98.8L555 100.75L571 103.77L585 107.65L597 111.8L609 116.94L621 123.41L632 130.67L641 137.85L652 148.21L653.32 147L661.8 133L670.64 121L679.34 111L689 101.4L699 92.91L713 82.68L726 74.81L736 69.73L748 64.63L762 59.77L777 55.83L794 52.71L804 51.52L824 50.65L844 51.56L854 52.7L867 54.82L883 58.73L896 62.93L910 68.55L922 74.55L934 81.82L946 90.66L953 96.74L961.47 105L970.26 115L978.31 126L985.16 137L992.18 151L997.22 164L1002.34 181L1003.19 185L1002.84 186L924 199.21L922.5 198L918.43 184L915.16 176L910.23 167L904.61 159L898.18 152L891 145.78L884 140.76L875 135.64L866 131.82L852 127.68L840 125.79L829 124.92L819 125.08L805 126.65L796 128.68L784 132.56L775 136.53L766 141.48L754.04 150L746.23 157L738.82 165L732.7 173L724.8 186L719.64 197L715.59 208L711.88 222L709.82 234L708.64 246L708.65 263L709.72 274L711.64 285L714.7 296L721.99 313L726.71 321L732.42 329L743 340.27L750 346.11L759 352.25L768 357.1L778 361.31L796 366.29L815 368.49L825 368.39L835 367.36L846 365.33L858 361.33L867 357.15L879 349.39L890.14 339L897.29 330L903.37 320L909 307L908.71 306L907 305.4L842 297.86L841.43 297L841.78 293L847.86 241L849 238.9L1004 256.7L1004.82 258L1004.22 264L980.95 449L980 450.03L973 449.45L919 443.12L914.14 442L913.8 441L914.74 433L926.27 340L926 337.53L925 338.54L917.05 357L908.34 374L899.21 388L890.16 399L879 409.81L866 419.38L851 427.36L841 431.23L826 435.2L812 437.28L795 437.78L775 436.29L759 433.2L739 427.29L722 420.18L709 413.13L697 405.19L686 396.58L676 387.18L669 379.64L661.98 371L651.81 356L639.58 332L634.67 319L630.86 306L625.87 279L624.88 268L624.53 252L626.28 225L625 224.62L603 232.1L601.76 231L596.45 218L589.35 206L582.21 197L574 189.47L562 181.67L550 176.65L539 173.79L521 171.71L503 172.42L493 173.87L481 176.66L462 183.65L449 190.51L437 198.92L427 208.15L417.62 219L408.78 233L403.77 244L399.61 257L396.81 272L395.86 290L396.83 305L399.7 322L403.55 335L408.48 347L415.61 360L423 370.31L434 382.25L445 391.3L459 400.21L470 405.36L481 409.49L496 413.42L509 415.24L527 415.64L544 414.39L558 411.27L570 407.21L581 402.25L594 394.54L595 394.47L596.15 396L625.43 461L626.04 463L625 464.38L605 473.29L583 480.43L560 485.34L544 487.27L518 488.27L498 487.21L483 485.36L472 483.3L453 478.36L436 472.43L416 463.1L395 450.29L382 440.17L367.02 426L354 411L341.74 393L332.71 376L331 374.92L92 431.28L87 431.88L82.89 417L12.68 119L1.74 72L0.6 65L2 63.9L19 59.88L273.05 1Z" fill="currentColor" fill-rule="evenodd"/><polygon points="1048.3,91.1 1181.4,27.9 1233.4,134.0 1172.5,158.1 1194.4,209.7 1093.0,218.7" fill="#c06a45"/></svg><span>Sitio web de MUSICAM Ecuador</span></div>
-  <div class="dos dos--arriba">
-    <div>
-      <p class="eyebrow">Google Analytics 4</p>
-      <h2 class="titular">Saber qué funciona, con <span class="alza">permiso</span>.</h2>
-      <p class="lead">Queda instalado y se enciende con el código de su cuenta. Cada visitante acepta o rechaza antes de que cargue, como pide la ley ecuatoriana.</p>
-      <ul class="lista corta">
-        <li><strong>Visitas</strong><p>Cuántas personas llegan, desde dónde y con qué aparato.</p></li>
-        <li><strong>Secciones vistas</strong><p>Qué partes leen: producto, casos, cifras.</p></li>
-        <li><strong>Contactos</strong><p>Clics a WhatsApp, teléfono, correo y botón de contacto.</p></li>
-      </ul>
-      <p class="para-que"><strong>Para qué sirve:</strong> decidir con datos qué mejorar y medir si el sitio trae clientes.</p>
-    </div>
-    <img class="captura" src="img/aviso-analytics.png" alt="Aviso de permiso de Google Analytics en el sitio" loading="lazy">
-  </div>
-</section></div>
-<div class="hueco"><section class="lamina ">
-<div class="barra"><svg class="logo" viewBox="0 0 1238 489" role="img" aria-label="Equator Consulting Group"><path d="M273.05 1L277 0.22L278.28 1L294.25 70L294 71.15L291 72.31L99 116.9L97.76 118L113.86 188L115 189.37L164 178.42L310 143.86L311.43 145L312.38 149L326.93 214L132 260.1L131.32 262L132.6 268L149.3 341L150 341.91L155 341.26L312.6 304L312.67 282L313.8 267L315.76 254L318.78 241L327.34 216L327.56 214L329.17 212L335.67 199L342.74 187L349.67 177L359.46 165L371 153.17L380.3 145L391 136.9L405 127.94L421 119.49L432 114.61L445 109.77L463 104.66L477 101.64L497 98.94L523 98.14L539 98.8L555 100.75L571 103.77L585 107.65L597 111.8L609 116.94L621 123.41L632 130.67L641 137.85L652 148.21L653.32 147L661.8 133L670.64 121L679.34 111L689 101.4L699 92.91L713 82.68L726 74.81L736 69.73L748 64.63L762 59.77L777 55.83L794 52.71L804 51.52L824 50.65L844 51.56L854 52.7L867 54.82L883 58.73L896 62.93L910 68.55L922 74.55L934 81.82L946 90.66L953 96.74L961.47 105L970.26 115L978.31 126L985.16 137L992.18 151L997.22 164L1002.34 181L1003.19 185L1002.84 186L924 199.21L922.5 198L918.43 184L915.16 176L910.23 167L904.61 159L898.18 152L891 145.78L884 140.76L875 135.64L866 131.82L852 127.68L840 125.79L829 124.92L819 125.08L805 126.65L796 128.68L784 132.56L775 136.53L766 141.48L754.04 150L746.23 157L738.82 165L732.7 173L724.8 186L719.64 197L715.59 208L711.88 222L709.82 234L708.64 246L708.65 263L709.72 274L711.64 285L714.7 296L721.99 313L726.71 321L732.42 329L743 340.27L750 346.11L759 352.25L768 357.1L778 361.31L796 366.29L815 368.49L825 368.39L835 367.36L846 365.33L858 361.33L867 357.15L879 349.39L890.14 339L897.29 330L903.37 320L909 307L908.71 306L907 305.4L842 297.86L841.43 297L841.78 293L847.86 241L849 238.9L1004 256.7L1004.82 258L1004.22 264L980.95 449L980 450.03L973 449.45L919 443.12L914.14 442L913.8 441L914.74 433L926.27 340L926 337.53L925 338.54L917.05 357L908.34 374L899.21 388L890.16 399L879 409.81L866 419.38L851 427.36L841 431.23L826 435.2L812 437.28L795 437.78L775 436.29L759 433.2L739 427.29L722 420.18L709 413.13L697 405.19L686 396.58L676 387.18L669 379.64L661.98 371L651.81 356L639.58 332L634.67 319L630.86 306L625.87 279L624.88 268L624.53 252L626.28 225L625 224.62L603 232.1L601.76 231L596.45 218L589.35 206L582.21 197L574 189.47L562 181.67L550 176.65L539 173.79L521 171.71L503 172.42L493 173.87L481 176.66L462 183.65L449 190.51L437 198.92L427 208.15L417.62 219L408.78 233L403.77 244L399.61 257L396.81 272L395.86 290L396.83 305L399.7 322L403.55 335L408.48 347L415.61 360L423 370.31L434 382.25L445 391.3L459 400.21L470 405.36L481 409.49L496 413.42L509 415.24L527 415.64L544 414.39L558 411.27L570 407.21L581 402.25L594 394.54L595 394.47L596.15 396L625.43 461L626.04 463L625 464.38L605 473.29L583 480.43L560 485.34L544 487.27L518 488.27L498 487.21L483 485.36L472 483.3L453 478.36L436 472.43L416 463.1L395 450.29L382 440.17L367.02 426L354 411L341.74 393L332.71 376L331 374.92L92 431.28L87 431.88L82.89 417L12.68 119L1.74 72L0.6 65L2 63.9L19 59.88L273.05 1Z" fill="currentColor" fill-rule="evenodd"/><polygon points="1048.3,91.1 1181.4,27.9 1233.4,134.0 1172.5,158.1 1194.4,209.7 1093.0,218.7" fill="#c06a45"/></svg><span>Sitio web de MUSICAM Ecuador</span></div>
-  <p class="eyebrow">Velocidad y privacidad, medidas</p>
-  <h2 class="titular">Rápido en un celular y sin <span class="alza">terceros</span>.</h2>
-  <table class="tabla">
-    <thead><tr><th></th><th>Celular con 4G lento</th><th>Computadora</th><th>Lo que pide Google</th></tr></thead>
-    <tbody>
-      <tr><td>Contenido principal visible</td><td>1,3 s</td><td>0,06 s</td><td>menos de 2,5 s</td></tr>
-      <tr><td>Saltos mientras carga</td><td>0</td><td>0</td><td>menos de 0,1</td></tr>
-      <tr><td>Tiempo que no responde al tacto</td><td>0 ms</td><td>0 ms</td><td>menos de 200 ms</td></tr>
-      <tr><td>Peso de la página</td><td>397 KB</td><td>235 KB</td><td></td></tr>
-    </tbody>
-  </table>
-  <p class="nota-larga">Con Analytics apagado, el sitio no se conecta con ningún servicio externo y no guarda cookies: la letra y todos los archivos salen del propio sitio. Medido en Chrome, mediana de tres cargas por página, el 16 de diciembre de 2026.</p>
-</section></div>
-<div class="hueco"><section class="lamina ">
-<div class="barra"><svg class="logo" viewBox="0 0 1238 489" role="img" aria-label="Equator Consulting Group"><path d="M273.05 1L277 0.22L278.28 1L294.25 70L294 71.15L291 72.31L99 116.9L97.76 118L113.86 188L115 189.37L164 178.42L310 143.86L311.43 145L312.38 149L326.93 214L132 260.1L131.32 262L132.6 268L149.3 341L150 341.91L155 341.26L312.6 304L312.67 282L313.8 267L315.76 254L318.78 241L327.34 216L327.56 214L329.17 212L335.67 199L342.74 187L349.67 177L359.46 165L371 153.17L380.3 145L391 136.9L405 127.94L421 119.49L432 114.61L445 109.77L463 104.66L477 101.64L497 98.94L523 98.14L539 98.8L555 100.75L571 103.77L585 107.65L597 111.8L609 116.94L621 123.41L632 130.67L641 137.85L652 148.21L653.32 147L661.8 133L670.64 121L679.34 111L689 101.4L699 92.91L713 82.68L726 74.81L736 69.73L748 64.63L762 59.77L777 55.83L794 52.71L804 51.52L824 50.65L844 51.56L854 52.7L867 54.82L883 58.73L896 62.93L910 68.55L922 74.55L934 81.82L946 90.66L953 96.74L961.47 105L970.26 115L978.31 126L985.16 137L992.18 151L997.22 164L1002.34 181L1003.19 185L1002.84 186L924 199.21L922.5 198L918.43 184L915.16 176L910.23 167L904.61 159L898.18 152L891 145.78L884 140.76L875 135.64L866 131.82L852 127.68L840 125.79L829 124.92L819 125.08L805 126.65L796 128.68L784 132.56L775 136.53L766 141.48L754.04 150L746.23 157L738.82 165L732.7 173L724.8 186L719.64 197L715.59 208L711.88 222L709.82 234L708.64 246L708.65 263L709.72 274L711.64 285L714.7 296L721.99 313L726.71 321L732.42 329L743 340.27L750 346.11L759 352.25L768 357.1L778 361.31L796 366.29L815 368.49L825 368.39L835 367.36L846 365.33L858 361.33L867 357.15L879 349.39L890.14 339L897.29 330L903.37 320L909 307L908.71 306L907 305.4L842 297.86L841.43 297L841.78 293L847.86 241L849 238.9L1004 256.7L1004.82 258L1004.22 264L980.95 449L980 450.03L973 449.45L919 443.12L914.14 442L913.8 441L914.74 433L926.27 340L926 337.53L925 338.54L917.05 357L908.34 374L899.21 388L890.16 399L879 409.81L866 419.38L851 427.36L841 431.23L826 435.2L812 437.28L795 437.78L775 436.29L759 433.2L739 427.29L722 420.18L709 413.13L697 405.19L686 396.58L676 387.18L669 379.64L661.98 371L651.81 356L639.58 332L634.67 319L630.86 306L625.87 279L624.88 268L624.53 252L626.28 225L625 224.62L603 232.1L601.76 231L596.45 218L589.35 206L582.21 197L574 189.47L562 181.67L550 176.65L539 173.79L521 171.71L503 172.42L493 173.87L481 176.66L462 183.65L449 190.51L437 198.92L427 208.15L417.62 219L408.78 233L403.77 244L399.61 257L396.81 272L395.86 290L396.83 305L399.7 322L403.55 335L408.48 347L415.61 360L423 370.31L434 382.25L445 391.3L459 400.21L470 405.36L481 409.49L496 413.42L509 415.24L527 415.64L544 414.39L558 411.27L570 407.21L581 402.25L594 394.54L595 394.47L596.15 396L625.43 461L626.04 463L625 464.38L605 473.29L583 480.43L560 485.34L544 487.27L518 488.27L498 487.21L483 485.36L472 483.3L453 478.36L436 472.43L416 463.1L395 450.29L382 440.17L367.02 426L354 411L341.74 393L332.71 376L331 374.92L92 431.28L87 431.88L82.89 417L12.68 119L1.74 72L0.6 65L2 63.9L19 59.88L273.05 1Z" fill="currentColor" fill-rule="evenodd"/><polygon points="1048.3,91.1 1181.4,27.9 1233.4,134.0 1172.5,158.1 1194.4,209.7 1093.0,218.7" fill="#c06a45"/></svg><span>Sitio web de MUSICAM Ecuador</span></div>
-  <div class="dos">
-    <div>
-      <p class="eyebrow">Lo legal</p>
-      <h2 class="titular">Tres páginas que protegen a la <span class="alza">empresa</span>.</h2>
-      <ul class="lista corta">
-        <li><strong>Aviso legal</strong><p>Quién es el dueño del sitio y las reglas de uso de textos y marcas.</p></li>
-        <li><strong>Política de privacidad</strong><p>Cumple la Ley Orgánica de Protección de Datos Personales del Ecuador (2021).</p></li>
-        <li><strong>Política de cookies</strong><p>Cambia sola según Analytics esté encendido o apagado. Nunca dice algo falso.</p></li>
-      </ul>
-      <p class="para-que"><strong>Para qué sirve:</strong> reduce el riesgo de sanciones y da confianza. Necesitan la razón social, el domicilio y la revisión de su abogado.</p>
-    </div>
-    <img class="captura" src="img/privacidad.jpg" alt="Página de política de privacidad" loading="lazy">
-  </div>
-</section></div>
-<div class="hueco"><section class="lamina ">
-<div class="barra"><svg class="logo" viewBox="0 0 1238 489" role="img" aria-label="Equator Consulting Group"><path d="M273.05 1L277 0.22L278.28 1L294.25 70L294 71.15L291 72.31L99 116.9L97.76 118L113.86 188L115 189.37L164 178.42L310 143.86L311.43 145L312.38 149L326.93 214L132 260.1L131.32 262L132.6 268L149.3 341L150 341.91L155 341.26L312.6 304L312.67 282L313.8 267L315.76 254L318.78 241L327.34 216L327.56 214L329.17 212L335.67 199L342.74 187L349.67 177L359.46 165L371 153.17L380.3 145L391 136.9L405 127.94L421 119.49L432 114.61L445 109.77L463 104.66L477 101.64L497 98.94L523 98.14L539 98.8L555 100.75L571 103.77L585 107.65L597 111.8L609 116.94L621 123.41L632 130.67L641 137.85L652 148.21L653.32 147L661.8 133L670.64 121L679.34 111L689 101.4L699 92.91L713 82.68L726 74.81L736 69.73L748 64.63L762 59.77L777 55.83L794 52.71L804 51.52L824 50.65L844 51.56L854 52.7L867 54.82L883 58.73L896 62.93L910 68.55L922 74.55L934 81.82L946 90.66L953 96.74L961.47 105L970.26 115L978.31 126L985.16 137L992.18 151L997.22 164L1002.34 181L1003.19 185L1002.84 186L924 199.21L922.5 198L918.43 184L915.16 176L910.23 167L904.61 159L898.18 152L891 145.78L884 140.76L875 135.64L866 131.82L852 127.68L840 125.79L829 124.92L819 125.08L805 126.65L796 128.68L784 132.56L775 136.53L766 141.48L754.04 150L746.23 157L738.82 165L732.7 173L724.8 186L719.64 197L715.59 208L711.88 222L709.82 234L708.64 246L708.65 263L709.72 274L711.64 285L714.7 296L721.99 313L726.71 321L732.42 329L743 340.27L750 346.11L759 352.25L768 357.1L778 361.31L796 366.29L815 368.49L825 368.39L835 367.36L846 365.33L858 361.33L867 357.15L879 349.39L890.14 339L897.29 330L903.37 320L909 307L908.71 306L907 305.4L842 297.86L841.43 297L841.78 293L847.86 241L849 238.9L1004 256.7L1004.82 258L1004.22 264L980.95 449L980 450.03L973 449.45L919 443.12L914.14 442L913.8 441L914.74 433L926.27 340L926 337.53L925 338.54L917.05 357L908.34 374L899.21 388L890.16 399L879 409.81L866 419.38L851 427.36L841 431.23L826 435.2L812 437.28L795 437.78L775 436.29L759 433.2L739 427.29L722 420.18L709 413.13L697 405.19L686 396.58L676 387.18L669 379.64L661.98 371L651.81 356L639.58 332L634.67 319L630.86 306L625.87 279L624.88 268L624.53 252L626.28 225L625 224.62L603 232.1L601.76 231L596.45 218L589.35 206L582.21 197L574 189.47L562 181.67L550 176.65L539 173.79L521 171.71L503 172.42L493 173.87L481 176.66L462 183.65L449 190.51L437 198.92L427 208.15L417.62 219L408.78 233L403.77 244L399.61 257L396.81 272L395.86 290L396.83 305L399.7 322L403.55 335L408.48 347L415.61 360L423 370.31L434 382.25L445 391.3L459 400.21L470 405.36L481 409.49L496 413.42L509 415.24L527 415.64L544 414.39L558 411.27L570 407.21L581 402.25L594 394.54L595 394.47L596.15 396L625.43 461L626.04 463L625 464.38L605 473.29L583 480.43L560 485.34L544 487.27L518 488.27L498 487.21L483 485.36L472 483.3L453 478.36L436 472.43L416 463.1L395 450.29L382 440.17L367.02 426L354 411L341.74 393L332.71 376L331 374.92L92 431.28L87 431.88L82.89 417L12.68 119L1.74 72L0.6 65L2 63.9L19 59.88L273.05 1Z" fill="currentColor" fill-rule="evenodd"/><polygon points="1048.3,91.1 1181.4,27.9 1233.4,134.0 1172.5,158.1 1194.4,209.7 1093.0,218.7" fill="#c06a45"/></svg><span>Sitio web de MUSICAM Ecuador</span></div>
-  <p class="eyebrow">Lo que necesitamos de ustedes</p>
-  <h2 class="titular">Para ponerlo en <span class="alza">internet</span>.</h2>
-  <ul class="lista">
-    <li><strong>El dominio</strong><p>La dirección del sitio, por ejemplo musicam.ec o musicam.com.ec. Se compra por año a nombre de la empresa en un registrador de dominios .ec. Si ya tienen uno, nos dicen cuál y quién lo administra.</p></li>
-    <li><strong>El hosting</strong><p>El lugar donde vive el sitio. Como es un sitio liviano, puede alojarse gratis en GitHub Pages o Cloudflare Pages, a nombre de la empresa. ECG lo configura.</p></li>
-    <li><strong>Una cuenta de Google de la empresa</strong><p>Con ella se crean Google Analytics (visitas), Search Console (cómo aparece en Google) y el perfil de Google Maps. Todo queda a nombre de MUSICAM.</p></li>
-    <li><strong>Acceso al dominio para verificarlo</strong><p>Google pide confirmar que el sitio es suyo con un registro en el dominio. Lo hacemos juntos.</p></li>
-  </ul>
-</section></div>
-<div class="hueco"><section class="lamina ">
-<div class="barra"><svg class="logo" viewBox="0 0 1238 489" role="img" aria-label="Equator Consulting Group"><path d="M273.05 1L277 0.22L278.28 1L294.25 70L294 71.15L291 72.31L99 116.9L97.76 118L113.86 188L115 189.37L164 178.42L310 143.86L311.43 145L312.38 149L326.93 214L132 260.1L131.32 262L132.6 268L149.3 341L150 341.91L155 341.26L312.6 304L312.67 282L313.8 267L315.76 254L318.78 241L327.34 216L327.56 214L329.17 212L335.67 199L342.74 187L349.67 177L359.46 165L371 153.17L380.3 145L391 136.9L405 127.94L421 119.49L432 114.61L445 109.77L463 104.66L477 101.64L497 98.94L523 98.14L539 98.8L555 100.75L571 103.77L585 107.65L597 111.8L609 116.94L621 123.41L632 130.67L641 137.85L652 148.21L653.32 147L661.8 133L670.64 121L679.34 111L689 101.4L699 92.91L713 82.68L726 74.81L736 69.73L748 64.63L762 59.77L777 55.83L794 52.71L804 51.52L824 50.65L844 51.56L854 52.7L867 54.82L883 58.73L896 62.93L910 68.55L922 74.55L934 81.82L946 90.66L953 96.74L961.47 105L970.26 115L978.31 126L985.16 137L992.18 151L997.22 164L1002.34 181L1003.19 185L1002.84 186L924 199.21L922.5 198L918.43 184L915.16 176L910.23 167L904.61 159L898.18 152L891 145.78L884 140.76L875 135.64L866 131.82L852 127.68L840 125.79L829 124.92L819 125.08L805 126.65L796 128.68L784 132.56L775 136.53L766 141.48L754.04 150L746.23 157L738.82 165L732.7 173L724.8 186L719.64 197L715.59 208L711.88 222L709.82 234L708.64 246L708.65 263L709.72 274L711.64 285L714.7 296L721.99 313L726.71 321L732.42 329L743 340.27L750 346.11L759 352.25L768 357.1L778 361.31L796 366.29L815 368.49L825 368.39L835 367.36L846 365.33L858 361.33L867 357.15L879 349.39L890.14 339L897.29 330L903.37 320L909 307L908.71 306L907 305.4L842 297.86L841.43 297L841.78 293L847.86 241L849 238.9L1004 256.7L1004.82 258L1004.22 264L980.95 449L980 450.03L973 449.45L919 443.12L914.14 442L913.8 441L914.74 433L926.27 340L926 337.53L925 338.54L917.05 357L908.34 374L899.21 388L890.16 399L879 409.81L866 419.38L851 427.36L841 431.23L826 435.2L812 437.28L795 437.78L775 436.29L759 433.2L739 427.29L722 420.18L709 413.13L697 405.19L686 396.58L676 387.18L669 379.64L661.98 371L651.81 356L639.58 332L634.67 319L630.86 306L625.87 279L624.88 268L624.53 252L626.28 225L625 224.62L603 232.1L601.76 231L596.45 218L589.35 206L582.21 197L574 189.47L562 181.67L550 176.65L539 173.79L521 171.71L503 172.42L493 173.87L481 176.66L462 183.65L449 190.51L437 198.92L427 208.15L417.62 219L408.78 233L403.77 244L399.61 257L396.81 272L395.86 290L396.83 305L399.7 322L403.55 335L408.48 347L415.61 360L423 370.31L434 382.25L445 391.3L459 400.21L470 405.36L481 409.49L496 413.42L509 415.24L527 415.64L544 414.39L558 411.27L570 407.21L581 402.25L594 394.54L595 394.47L596.15 396L625.43 461L626.04 463L625 464.38L605 473.29L583 480.43L560 485.34L544 487.27L518 488.27L498 487.21L483 485.36L472 483.3L453 478.36L436 472.43L416 463.1L395 450.29L382 440.17L367.02 426L354 411L341.74 393L332.71 376L331 374.92L92 431.28L87 431.88L82.89 417L12.68 119L1.74 72L0.6 65L2 63.9L19 59.88L273.05 1Z" fill="currentColor" fill-rule="evenodd"/><polygon points="1048.3,91.1 1181.4,27.9 1233.4,134.0 1172.5,158.1 1194.4,209.7 1093.0,218.7" fill="#c06a45"/></svg><span>Sitio web de MUSICAM Ecuador</span></div>
-  <p class="eyebrow">Lo que necesitamos de ustedes</p>
-  <h2 class="titular">Para completar el <span class="alza">contenido</span>.</h2>
-  <div class="dos dos--listas">
-    <ul class="lista corta">
-      <li><strong>Contacto en Ecuador</strong><p>Teléfono, WhatsApp, correo y dirección de la oficina.</p></li>
-      <li><strong>Datos legales</strong><p>Razón social, domicilio y un correo para temas de datos personales.</p></li>
-      <li><strong>Permisos</strong><p>De Noé, Inditex y Mall El Jardín para nombrarlos. Y si hay clientes nuevos en Ecuador, sumarlos.</p></li>
-    </ul>
-    <ul class="lista corta">
-      <li><strong>Confirmar cifras</strong><p>Si siguen vigentes los 78 países y los más de 1000 puntos en Ecuador.</p></li>
-      <li><strong>Imágenes</strong><p>Una captura actual de la plataforma RMX y fotos propias de equipos y locales.</p></li>
-      <li><strong>La marca</strong><p>Si el sitio sale como MUSICAM, SoundMachine Ecuador o las dos, y el logo en mejor resolución.</p></li>
-    </ul>
-  </div>
-</section></div>
-<div class="hueco"><section class="lamina cierre terracota">
-  <div class="barra"><svg class="logo grande" viewBox="0 0 1238 489" role="img" aria-label="Equator Consulting Group"><path d="M273.05 1L277 0.22L278.28 1L294.25 70L294 71.15L291 72.31L99 116.9L97.76 118L113.86 188L115 189.37L164 178.42L310 143.86L311.43 145L312.38 149L326.93 214L132 260.1L131.32 262L132.6 268L149.3 341L150 341.91L155 341.26L312.6 304L312.67 282L313.8 267L315.76 254L318.78 241L327.34 216L327.56 214L329.17 212L335.67 199L342.74 187L349.67 177L359.46 165L371 153.17L380.3 145L391 136.9L405 127.94L421 119.49L432 114.61L445 109.77L463 104.66L477 101.64L497 98.94L523 98.14L539 98.8L555 100.75L571 103.77L585 107.65L597 111.8L609 116.94L621 123.41L632 130.67L641 137.85L652 148.21L653.32 147L661.8 133L670.64 121L679.34 111L689 101.4L699 92.91L713 82.68L726 74.81L736 69.73L748 64.63L762 59.77L777 55.83L794 52.71L804 51.52L824 50.65L844 51.56L854 52.7L867 54.82L883 58.73L896 62.93L910 68.55L922 74.55L934 81.82L946 90.66L953 96.74L961.47 105L970.26 115L978.31 126L985.16 137L992.18 151L997.22 164L1002.34 181L1003.19 185L1002.84 186L924 199.21L922.5 198L918.43 184L915.16 176L910.23 167L904.61 159L898.18 152L891 145.78L884 140.76L875 135.64L866 131.82L852 127.68L840 125.79L829 124.92L819 125.08L805 126.65L796 128.68L784 132.56L775 136.53L766 141.48L754.04 150L746.23 157L738.82 165L732.7 173L724.8 186L719.64 197L715.59 208L711.88 222L709.82 234L708.64 246L708.65 263L709.72 274L711.64 285L714.7 296L721.99 313L726.71 321L732.42 329L743 340.27L750 346.11L759 352.25L768 357.1L778 361.31L796 366.29L815 368.49L825 368.39L835 367.36L846 365.33L858 361.33L867 357.15L879 349.39L890.14 339L897.29 330L903.37 320L909 307L908.71 306L907 305.4L842 297.86L841.43 297L841.78 293L847.86 241L849 238.9L1004 256.7L1004.82 258L1004.22 264L980.95 449L980 450.03L973 449.45L919 443.12L914.14 442L913.8 441L914.74 433L926.27 340L926 337.53L925 338.54L917.05 357L908.34 374L899.21 388L890.16 399L879 409.81L866 419.38L851 427.36L841 431.23L826 435.2L812 437.28L795 437.78L775 436.29L759 433.2L739 427.29L722 420.18L709 413.13L697 405.19L686 396.58L676 387.18L669 379.64L661.98 371L651.81 356L639.58 332L634.67 319L630.86 306L625.87 279L624.88 268L624.53 252L626.28 225L625 224.62L603 232.1L601.76 231L596.45 218L589.35 206L582.21 197L574 189.47L562 181.67L550 176.65L539 173.79L521 171.71L503 172.42L493 173.87L481 176.66L462 183.65L449 190.51L437 198.92L427 208.15L417.62 219L408.78 233L403.77 244L399.61 257L396.81 272L395.86 290L396.83 305L399.7 322L403.55 335L408.48 347L415.61 360L423 370.31L434 382.25L445 391.3L459 400.21L470 405.36L481 409.49L496 413.42L509 415.24L527 415.64L544 414.39L558 411.27L570 407.21L581 402.25L594 394.54L595 394.47L596.15 396L625.43 461L626.04 463L625 464.38L605 473.29L583 480.43L560 485.34L544 487.27L518 488.27L498 487.21L483 485.36L472 483.3L453 478.36L436 472.43L416 463.1L395 450.29L382 440.17L367.02 426L354 411L341.74 393L332.71 376L331 374.92L92 431.28L87 431.88L82.89 417L12.68 119L1.74 72L0.6 65L2 63.9L19 59.88L273.05 1Z" fill="currentColor" fill-rule="evenodd"/><polygon points="1048.3,91.1 1181.4,27.9 1233.4,134.0 1172.5,158.1 1194.4,209.7 1093.0,218.7" fill="#1e232a"/></svg><span>info@equatorcg.com</span></div>
-  <p class="eyebrow">Cómo seguimos</p>
-  <h2 class="display cierre__titulo">Con sus datos, el sitio <span class="alza">sale</span>.</h2>
-  <ul class="pasos-cierre">
-    <li><strong>Enero</strong><p>Nos reunimos, revisamos el sitio juntos y nos pasan los datos.</p></li>
-    <li><strong>Esa semana</strong><p>ECG completa el contenido, conecta Google y publica.</p></li>
-    <li><strong>Después</strong><p>Revisamos juntos lo que dice Analytics y ajustamos.</p></li>
-  </ul>
-  <p class="linea">La consultora de las economías emergentes.</p>
-</section></div>
-</main>
-<script type="module">
-  import { virar } from "./marca/virar.js";
-  virar();
-  // En pantalla, cada lámina se escala para entrar completa; las flechas pasan de lámina.
-  const laminas = [...document.querySelectorAll(".lamina")];
-  const ajustar = () => {
-    const k = Math.min(window.innerWidth / 1280, (window.innerHeight - 0) / 720);
-    document.documentElement.style.setProperty("--k", Math.min(k, 1.6));
-  };
-  ajustar(); addEventListener("resize", ajustar);
-  addEventListener("keydown", (e) => {
-    if (!["ArrowDown", "ArrowRight", "PageDown", " ", "ArrowUp", "ArrowLeft", "PageUp"].includes(e.key)) return;
-    e.preventDefault();
-    const centro = innerHeight / 2;
-    let i = laminas.findIndex((l) => l.getBoundingClientRect().bottom > centro);
-    i = Math.max(0, i + (["ArrowUp", "ArrowLeft", "PageUp"].includes(e.key) ? -1 : 1));
-    laminas[Math.min(i, laminas.length - 1)].parentElement.scrollIntoView({ behavior: "smooth", block: "center" });
-  });
-</script>
+  </footer>
+
+  <script src="analitica.js" defer></script>
+  <script src="assets/vendor/motion-14.14.0.js" defer></script>
+  <script src="main.js" defer></script>
 </body>
 </html>
