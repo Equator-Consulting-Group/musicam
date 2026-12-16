@@ -1,0 +1,78 @@
+/* Sistema de marca de ECG para piezas impresas y de pantalla.
+   Tokens tomados de la web (ecg-website/DESIGN.md). No aproximar. */
+@font-face { font-family: "Bricolage"; src: url("bricolage-grotesque.woff2") format("woff2"); font-weight: 400 800; font-display: block; }
+@font-face { font-family: "Hanken"; src: url("hanken-grotesk.woff2") format("woff2"); font-weight: 300 700; font-display: block; }
+
+:root {
+  --papel: #f9f6f0;
+  --papel-hondo: #f1ece1;
+  --blanco-calido: #fbf9f6;
+  --grafito: #1e232a;
+  --grafito-suave: rgba(30, 35, 42, 0.62);
+  --grafito-tenue: rgba(30, 35, 42, 0.40);
+  --terracota: #c06a45;
+  --terracota-profundo: #8f4a2e;
+  --arena: #ecdbcd;
+  --sage: #7c8b79;
+  --noche: #14171c;
+  --crema: #fbf4ec;
+  --borde: rgba(30, 35, 42, 0.10);
+  --borde-fuerte: rgba(30, 35, 42, 0.18);
+  --mark: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%201238%20489%22%3E%3Cpath%20d%3D%22M273.05%201L277%200.22L278.28%201L294.25%2070L294%2071.15L291%2072.31L99%20116.9L97.76%20118L113.86%20188L115%20189.37L164%20178.42L310%20143.86L311.43%20145L312.38%20149L326.93%20214L132%20260.1L131.32%20262L132.6%20268L149.3%20341L150%20341.91L155%20341.26L312.6%20304L312.67%20282L313.8%20267L315.76%20254L318.78%20241L327.34%20216L327.56%20214L329.17%20212L335.67%20199L342.74%20187L349.67%20177L359.46%20165L371%20153.17L380.3%20145L391%20136.9L405%20127.94L421%20119.49L432%20114.61L445%20109.77L463%20104.66L477%20101.64L497%2098.94L523%2098.14L539%2098.8L555%20100.75L571%20103.77L585%20107.65L597%20111.8L609%20116.94L621%20123.41L632%20130.67L641%20137.85L652%20148.21L653.32%20147L661.8%20133L670.64%20121L679.34%20111L689%20101.4L699%2092.91L713%2082.68L726%2074.81L736%2069.73L748%2064.63L762%2059.77L777%2055.83L794%2052.71L804%2051.52L824%2050.65L844%2051.56L854%2052.7L867%2054.82L883%2058.73L896%2062.93L910%2068.55L922%2074.55L934%2081.82L946%2090.66L953%2096.74L961.47%20105L970.26%20115L978.31%20126L985.16%20137L992.18%20151L997.22%20164L1002.34%20181L1003.19%20185L1002.84%20186L924%20199.21L922.5%20198L918.43%20184L915.16%20176L910.23%20167L904.61%20159L898.18%20152L891%20145.78L884%20140.76L875%20135.64L866%20131.82L852%20127.68L840%20125.79L829%20124.92L819%20125.08L805%20126.65L796%20128.68L784%20132.56L775%20136.53L766%20141.48L754.04%20150L746.23%20157L738.82%20165L732.7%20173L724.8%20186L719.64%20197L715.59%20208L711.88%20222L709.82%20234L708.64%20246L708.65%20263L709.72%20274L711.64%20285L714.7%20296L721.99%20313L726.71%20321L732.42%20329L743%20340.27L750%20346.11L759%20352.25L768%20357.1L778%20361.31L796%20366.29L815%20368.49L825%20368.39L835%20367.36L846%20365.33L858%20361.33L867%20357.15L879%20349.39L890.14%20339L897.29%20330L903.37%20320L909%20307L908.71%20306L907%20305.4L842%20297.86L841.43%20297L841.78%20293L847.86%20241L849%20238.9L1004%20256.7L1004.82%20258L1004.22%20264L980.95%20449L980%20450.03L973%20449.45L919%20443.12L914.14%20442L913.8%20441L914.74%20433L926.27%20340L926%20337.53L925%20338.54L917.05%20357L908.34%20374L899.21%20388L890.16%20399L879%20409.81L866%20419.38L851%20427.36L841%20431.23L826%20435.2L812%20437.28L795%20437.78L775%20436.29L759%20433.2L739%20427.29L722%20420.18L709%20413.13L697%20405.19L686%20396.58L676%20387.18L669%20379.64L661.98%20371L651.81%20356L639.58%20332L634.67%20319L630.86%20306L625.87%20279L624.88%20268L624.53%20252L626.28%20225L625%20224.62L603%20232.1L601.76%20231L596.45%20218L589.35%20206L582.21%20197L574%20189.47L562%20181.67L550%20176.65L539%20173.79L521%20171.71L503%20172.42L493%20173.87L481%20176.66L462%20183.65L449%20190.51L437%20198.92L427%20208.15L417.62%20219L408.78%20233L403.77%20244L399.61%20257L396.81%20272L395.86%20290L396.83%20305L399.7%20322L403.55%20335L408.48%20347L415.61%20360L423%20370.31L434%20382.25L445%20391.3L459%20400.21L470%20405.36L481%20409.49L496%20413.42L509%20415.24L527%20415.64L544%20414.39L558%20411.27L570%20407.21L581%20402.25L594%20394.54L595%20394.47L596.15%20396L625.43%20461L626.04%20463L625%20464.38L605%20473.29L583%20480.43L560%20485.34L544%20487.27L518%20488.27L498%20487.21L483%20485.36L472%20483.3L453%20478.36L436%20472.43L416%20463.1L395%20450.29L382%20440.17L367.02%20426L354%20411L341.74%20393L332.71%20376L331%20374.92L92%20431.28L87%20431.88L82.89%20417L12.68%20119L1.74%2072L0.6%2065L2%2063.9L19%2059.88L273.05%201Z%22%20fill%3D%22%23000%22%20fill-rule%3D%22evenodd%22/%3E%3C/svg%3E");
+  --mark-marco: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%201238%20489%22%3E%3Cpolygon%20points%3D%221048.3%2C91.1%201181.4%2C27.9%201233.4%2C134.0%201172.5%2C158.1%201194.4%2C209.7%201093.0%2C218.7%22%20fill%3D%22%23000%22/%3E%3C/svg%3E");
+  --marco: var(--terracota);
+  --simbolo: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%22-101%20-101%20203%20203%22%3E%3Cpolygon%20points%3D%22-92.5%2C-32.2%2040.5%2C-95.4%2092.5%2C10.7%2031.6%2C34.9%2053.6%2C86.4%20-47.8%2C95.4%22%20fill%3D%22%23C06A45%22/%3E%3C/svg%3E");
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: transparent; }
+body {
+  font-family: "Hanken", system-ui, sans-serif;
+  color: var(--grafito);
+  -webkit-font-smoothing: antialiased;
+  font-feature-settings: "ss01", "cv01";
+}
+
+/* La marca es una máscara: las letras toman el color de donde caen.
+   El marco (Arte Madí) es una segunda capa: terracota por defecto, grafito sobre terracota.
+   Las dos máscaras van en línea para que el logo se vea también abriendo el archivo directo. */
+.mark {
+  display: block;
+  position: relative;
+  aspect-ratio: 1238 / 489;
+}
+.mark::before, .mark::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  -webkit-mask-position: center; mask-position: center;
+  -webkit-mask-size: contain; mask-size: contain;
+  -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat;
+}
+.mark::before { background: currentColor; -webkit-mask-image: var(--mark); mask-image: var(--mark); }
+.mark::after { background: var(--marco); -webkit-mask-image: var(--mark-marco); mask-image: var(--mark-marco); }
+.mark.una-tinta::after, .mark.agua::after { background: currentColor; }
+.terracota .mark, .acento .mark, .mark.sobre-terracota { --marco: var(--grafito); }
+/* El símbolo: el marco solo, centrado. Avatar, favicon y cierres. Toma el color de donde cae. */
+.simbolo { display: block; aspect-ratio: 1; background: currentColor; -webkit-mask: var(--simbolo) center / contain no-repeat; mask: var(--simbolo) center / contain no-repeat; }
+
+.display {
+  font-family: "Bricolage", "Hanken", sans-serif;
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+}
+.titular {
+  font-family: "Bricolage", "Hanken", sans-serif;
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -0.025em;
+}
+.eyebrow {
+  font-family: "Bricolage", "Hanken", sans-serif;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  color: var(--terracota-profundo);
+}
+.eyebrow .n { color: var(--terracota); margin-right: 0.6em; }
+.virada > span { display: inline-block; }

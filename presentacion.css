@@ -1,0 +1,114 @@
+/* Presentación del sitio de MUSICAM: láminas 16:9 (1280 x 720) con el sistema de
+   marca de ECG (branding/marca). En pantalla cada lámina se escala para entrar
+   completa (--k); al imprimir, una lámina por página. */
+
+html { background: #e9e4dc; }
+body { min-height: 100vh; }
+.mazo { display: grid; justify-items: center; gap: calc(28px * var(--k, 1)); padding: calc(28px * var(--k, 1)) 0; }
+.hueco { width: calc(1280px * var(--k, 1)); height: calc(720px * var(--k, 1)); }
+.lamina {
+  position: relative; width: 1280px; height: 720px; overflow: hidden;
+  transform: scale(var(--k, 1)); transform-origin: 0 0;
+  background: var(--papel); color: var(--grafito);
+  padding: 44px 72px 48px; display: flex; flex-direction: column;
+  box-shadow: 0 1px 0 rgba(0,0,0,.04), 0 18px 40px rgba(30,35,42,.10);
+}
+
+/* Barra: la marca va en toda lámina */
+.barra { display: flex; justify-content: space-between; align-items: center; font-size: 14px; color: var(--grafito-suave); }
+.barra .logo { display: block; width: 92px; height: auto; color: var(--grafito); }
+.barra .logo.grande { width: 150px; }
+
+h1, h2 { font-variation-settings: "opsz" 14; }
+.eyebrow { font-size: 19px; margin-top: 34px; }
+.titular { font-size: 46px; margin-top: 10px; max-width: 900px; }
+.alza { color: var(--terracota); display: inline-block; transform: translateY(-0.07em); }
+.lead { margin-top: 20px; font-size: 20px; line-height: 1.5; max-width: 560px; }
+p, li { line-height: 1.5; }
+h3 { font-family: "Bricolage", "Hanken", sans-serif; font-variation-settings: "opsz" 14; font-weight: 600; font-size: 21px; letter-spacing: -0.01em; }
+
+.para-que { margin-top: 22px; font-size: 17px; max-width: 560px; padding-top: 14px; border-top: 1px solid var(--borde-fuerte); }
+.para-que strong { color: var(--terracota-profundo); font-weight: 600; }
+.aviso { margin-top: 14px; font-size: 15px; color: var(--grafito-suave); max-width: 560px; }
+.nota-larga { margin-top: auto; font-size: 16px; color: var(--grafito-suave); max-width: 980px; }
+
+/* Dos columnas: texto y captura */
+.dos { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; flex: 1; min-height: 0; }
+.dos > div > .eyebrow:first-child { margin-top: 0; }
+.captura { display: block; width: 100%; height: auto; max-height: 520px; object-fit: cover; object-position: top; border-radius: 10px; border: 1px solid var(--borde-fuerte); }
+.figura { margin: 0; }
+.figura figcaption { margin-top: 10px; font-size: 14px; color: var(--grafito-suave); }
+.dos--tabla { margin-top: 26px; align-items: start; grid-template-columns: 1.15fr .85fr; }
+.dos--listas { margin-top: 26px; align-items: start; }
+
+.usos { list-style: none; margin-top: 20px; display: grid; gap: 8px; font-size: 17px; }
+.usos li { padding-left: 18px; position: relative; }
+.usos li::before { content: ""; position: absolute; left: 0; top: .62em; width: 7px; height: 7px; border-radius: 50%; background: var(--terracota); }
+
+/* Tres ideas */
+.tres { margin-top: 44px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; border-top: 1px solid var(--borde-fuerte); padding-top: 26px; }
+.tres p { margin-top: 10px; color: var(--grafito-suave); font-size: 17px; }
+
+/* Listas de dos columnas (qué es / para qué) */
+.lista { list-style: none; margin-top: 22px; border-top: 1px solid var(--borde-fuerte); }
+.lista li { display: grid; grid-template-columns: 250px 1fr; gap: 24px; padding: 13px 0; border-bottom: 1px solid var(--borde); }
+.lista li strong { font-family: "Bricolage", "Hanken", sans-serif; font-variation-settings: "opsz" 14; font-weight: 600; font-size: 18px; }
+.lista li p { color: var(--grafito-suave); font-size: 16px; }
+.dos--tabla .lista { margin-top: 0; }
+.dos--tabla .lista li { grid-template-columns: 190px 1fr; padding: 11px 0; }
+.lista.corta li { grid-template-columns: 1fr; gap: 4px; padding: 11px 0; }
+
+/* Aparatos */
+.aparatos { margin-top: 26px; display: flex; gap: 22px; align-items: flex-start; flex: 1; min-height: 0; }
+.aparatos .tel { height: 395px; width: auto; border-radius: 22px; border: 1px solid var(--borde-fuerte); }
+.aparatos .tab { height: 395px; width: auto; border-radius: 16px; border: 1px solid var(--borde-fuerte); }
+.texto-aparatos { display: grid; gap: 14px; font-size: 17px; max-width: 330px; }
+.texto-aparatos .para-que { margin-top: 4px; }
+
+/* Tabla de velocidad */
+.tabla { margin-top: 30px; width: 100%; border-collapse: collapse; font-size: 18px; }
+.tabla th { text-align: left; font-weight: 500; color: var(--grafito-suave); font-size: 15px; padding: 0 0 12px; border-bottom: 1px solid var(--borde-fuerte); }
+.tabla td { padding: 15px 0; border-bottom: 1px solid var(--borde); }
+.tabla td:nth-child(2) { font-family: "Bricolage", "Hanken", sans-serif; font-variation-settings: "opsz" 14; font-weight: 600; font-size: 24px; color: var(--terracota-profundo); }
+.tabla td:nth-child(3) { font-family: "Bricolage", "Hanken", sans-serif; font-variation-settings: "opsz" 14; font-weight: 500; font-size: 20px; }
+.tabla td:last-child { color: var(--grafito-suave); }
+
+/* Portada y cierre en terracota, con el logo sobre terracota (marco en grafito) */
+.terracota { background: var(--terracota); color: var(--crema); }
+.terracota .barra { color: rgba(251, 244, 236, .82); }
+.terracota .barra .logo { color: var(--crema); }
+.terracota .eyebrow { color: var(--grafito); }
+.terracota .alza { color: var(--grafito); }
+.portada .eyebrow { margin-top: 150px; font-size: 22px; }
+.portada h1 { margin-top: 14px; font-size: 104px; max-width: 1000px; }
+.portada .bajada { margin-top: 26px; max-width: 640px; font-size: 22px; line-height: 1.45; color: rgba(251, 244, 236, .9); }
+.portada .para { margin-top: auto; display: grid; grid-template-columns: auto 1fr; gap: 6px 26px; font-size: 16px; }
+.portada .para dt { color: rgba(251, 244, 236, .7); }
+.portada .para dd { margin: 0; }
+
+.cierre .eyebrow { margin-top: 110px; font-size: 22px; }
+.cierre__titulo { margin-top: 14px; font-size: 76px; max-width: 1000px; }
+.pasos-cierre { list-style: none; margin-top: 44px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; border-top: 1px solid rgba(251, 244, 236, .35); padding-top: 22px; }
+.pasos-cierre strong { font-family: "Bricolage", "Hanken", sans-serif; font-variation-settings: "opsz" 14; font-weight: 600; font-size: 22px; color: var(--grafito); }
+.pasos-cierre p { margin-top: 8px; font-size: 17px; color: rgba(251, 244, 236, .92); }
+.linea { margin-top: auto; font-family: "Bricolage", "Hanken", sans-serif; font-variation-settings: "opsz" 14; font-weight: 500; font-size: 20px; color: var(--grafito); }
+
+/* Impresión y PDF: una lámina por página, sin escala */
+@page { size: 1280px 720px; margin: 0; }
+@media print {
+  html, body { background: none; }
+  .mazo { display: block; padding: 0; gap: 0; }
+  .hueco { width: 1280px; height: 720px; break-after: page; }
+  .lamina { transform: none; box-shadow: none; }
+}
+
+/* Láminas con mucho contenido: arriba, no centradas */
+.dos--arriba { align-items: start; margin-top: 30px; }
+.dos--arriba .lead { margin-top: 14px; }
+.dos--arriba .lista.corta li { padding: 8px 0; }
+.dos--arriba .para-que { margin-top: 16px; }
+
+.ver-sitio { margin-top: 18px; }
+.ver-sitio a { display: inline-block; padding: 12px 22px; border-radius: 999px; background: var(--grafito); color: var(--crema); text-decoration: none; font-weight: 600; font-size: 16px; }
+.ver-sitio a:hover { background: var(--terracota-profundo); }
+@media print { .ver-sitio { display: none; } }
